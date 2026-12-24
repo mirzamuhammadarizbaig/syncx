@@ -1,0 +1,3401 @@
+{
+  "institute": {
+    "name": "SYNCX Coaching Centre",
+    "slug": "demo-coaching",
+    "description": "Private Coaching & Academic Development Centre for Grade 6 to Grade 12, entry test preparation and skill courses. Established 2018. Demonstration data: the institute, people, fees and contacts are fictional.",
+    "address": "Plot D-00, Demo Street, Block 13, Gulshan-e-Iqbal, Karachi",
+    "phone": "+92 300 0000001",
+    "email": "info@syncxcoaching.example",
+    "website": "https://www.syncxcoaching.vercel.app",
+    "operating_hours": "Monday-Saturday, 08:00-21:00 (admissions 10:00-18:00). Sunday office closed.",
+    "contacts": {
+      "answer_notice": "Demonstration data: fees and contacts are fictional.",
+      "whatsapp": "+92 300 0000002",
+      "admission_office": "+92 300 0000003",
+      "admissions_email": "admissions@syncxcoaching.example",
+      "accounts_email": "accounts@syncxcoaching.example"
+    }
+  },
+  "courses": [
+    {
+      "code": "SCH-06",
+      "name": "Grade 6",
+      "group_name": "School Programmes",
+      "description": "Solve grade-level mathematics problems with clear working • Explain core science concepts using examples • Read and write confidently in English and Urdu • Build regular study and homework habits",
+      "eligibility": "Passed Grade 5 (or equivalent)",
+      "duration": "11 months",
+      "duration_months": 11,
+      "intake_dates": [
+        "2027-04-01"
+      ],
+      "subjects": [
+        "Mathematics",
+        "General Science",
+        "English",
+        "Urdu",
+        "Sindhi",
+        "Social Studies",
+        "Islamiat",
+        "Computer"
+      ],
+      "syllabus": {
+        "Mathematics": "Whole numbers, factors and multiples, fractions, decimals, ratio, basic algebra, angles, perimeter and area, data handling",
+        "General Science": "Cells, plant and human systems, matter and its states, force and energy, Earth and space",
+        "English": "Reading comprehension, tenses, parts of speech, vocabulary, paragraph, letter and essay writing",
+        "Urdu": "Nasar, nazm, grammar (qawaid), khulasa, tashreeh, letters and mazmoon",
+        "Sindhi": "Reading, vocabulary, basic grammar, translation and short composition",
+        "Social Studies": "History, geography, civics, map skills and Pakistan studies basics",
+        "Islamiat": "Quranic passages, Hadith, Seerah, beliefs, ethics and daily-life guidance (Ethics for non-Muslim students)",
+        "Computer": "Computer parts, operating systems, typing, word processing, internet safety, introduction to logic"
+      },
+      "certificate": "Institute progress report and programme completion certificate (not a board certificate)",
+      "fee_monthly": 3500,
+      "fee_admission": 3000,
+      "fee_registration": 1000,
+      "fee_materials": 4000,
+      "fee_exam": 2500,
+      "fee_lab": 0,
+      "fee_deposit": 3000,
+      "total_estimated_cost": 49000,
+      "due_at_joining": 14500,
+      "facets": {
+        "grade": 6,
+        "level": "school"
+      },
+      "aliases": [],
+      "batches": [
+        {
+          "name": "SCH-M",
+          "days": "Mon-Fri",
+          "start_time": "09:00",
+          "end_time": "11:30"
+        },
+        {
+          "name": "SCH-A",
+          "days": "Mon-Fri",
+          "start_time": "15:00",
+          "end_time": "17:30"
+        }
+      ],
+      "source_reference": "Section 3, SCH-06",
+      "source_page": 7,
+      "weekly_timetable": {
+        "Mon": [
+          "Maths",
+          "Science",
+          "English"
+        ],
+        "Tue": [
+          "Urdu",
+          "Maths",
+          "Science"
+        ],
+        "Wed": [
+          "English",
+          "Sindhi",
+          "Social Studies"
+        ],
+        "Thu": [
+          "Maths",
+          "Science",
+          "Islamiat"
+        ],
+        "Fri": [
+          "English",
+          "Computer",
+          "Maths"
+        ]
+      }
+    },
+    {
+      "code": "SCH-07",
+      "name": "Grade 7",
+      "group_name": "School Programmes",
+      "description": "Solve grade-level mathematics problems with clear working • Explain core science concepts using examples • Read and write confidently in English and Urdu • Build regular study and homework habits",
+      "eligibility": "Passed Grade 6 (or equivalent)",
+      "duration": "11 months",
+      "duration_months": 11,
+      "intake_dates": [
+        "2027-04-01"
+      ],
+      "subjects": [
+        "Mathematics",
+        "General Science",
+        "English",
+        "Urdu",
+        "Sindhi",
+        "Social Studies",
+        "Islamiat",
+        "Computer"
+      ],
+      "syllabus": {
+        "Mathematics": "Integers, rational numbers, percentages, profit and loss, linear equations, triangles, volume, graphs",
+        "General Science": "Nutrition, respiration, atoms and elements, heat, light, ecosystems",
+        "English": "Reading comprehension, tenses, parts of speech, vocabulary, paragraph, letter and essay writing",
+        "Urdu": "Nasar, nazm, grammar (qawaid), khulasa, tashreeh, letters and mazmoon",
+        "Sindhi": "Reading, vocabulary, basic grammar, translation and short composition",
+        "Social Studies": "History, geography, civics, map skills and Pakistan studies basics",
+        "Islamiat": "Quranic passages, Hadith, Seerah, beliefs, ethics and daily-life guidance (Ethics for non-Muslim students)",
+        "Computer": "Computer parts, operating systems, typing, word processing, internet safety, introduction to logic"
+      },
+      "certificate": "Institute progress report and programme completion certificate (not a board certificate)",
+      "fee_monthly": 3800,
+      "fee_admission": 3000,
+      "fee_registration": 1000,
+      "fee_materials": 4000,
+      "fee_exam": 2500,
+      "fee_lab": 0,
+      "fee_deposit": 3000,
+      "total_estimated_cost": 52300,
+      "due_at_joining": 14800,
+      "facets": {
+        "grade": 7,
+        "level": "school"
+      },
+      "aliases": [],
+      "batches": [
+        {
+          "name": "SCH-M",
+          "days": "Mon-Fri",
+          "start_time": "09:00",
+          "end_time": "11:30"
+        },
+        {
+          "name": "SCH-A",
+          "days": "Mon-Fri",
+          "start_time": "15:00",
+          "end_time": "17:30"
+        }
+      ],
+      "source_reference": "Section 3, SCH-07",
+      "source_page": 8,
+      "weekly_timetable": {
+        "Mon": [
+          "Maths",
+          "Science",
+          "English"
+        ],
+        "Tue": [
+          "Urdu",
+          "Maths",
+          "Science"
+        ],
+        "Wed": [
+          "English",
+          "Sindhi",
+          "Social Studies"
+        ],
+        "Thu": [
+          "Maths",
+          "Science",
+          "Islamiat"
+        ],
+        "Fri": [
+          "English",
+          "Computer",
+          "Maths"
+        ]
+      }
+    },
+    {
+      "code": "SCH-08",
+      "name": "Grade 8",
+      "group_name": "School Programmes",
+      "description": "Solve grade-level mathematics problems with clear working • Explain core science concepts using examples • Read and write confidently in English and Urdu • Build regular study and homework habits",
+      "eligibility": "Passed Grade 7 (or equivalent)",
+      "duration": "11 months",
+      "duration_months": 11,
+      "intake_dates": [
+        "2027-04-01"
+      ],
+      "subjects": [
+        "Mathematics",
+        "General Science",
+        "English",
+        "Urdu",
+        "Sindhi",
+        "Social Studies",
+        "Islamiat",
+        "Computer"
+      ],
+      "syllabus": {
+        "Mathematics": "Real numbers, squares and cube roots, algebraic identities, simultaneous equations, circles, Pythagoras theorem, statistics",
+        "General Science": "Reproduction, heredity basics, chemical reactions, acids and bases, electricity, sound",
+        "English": "Reading comprehension, tenses, parts of speech, vocabulary, paragraph, letter and essay writing",
+        "Urdu": "Nasar, nazm, grammar (qawaid), khulasa, tashreeh, letters and mazmoon",
+        "Sindhi": "Reading, vocabulary, basic grammar, translation and short composition",
+        "Social Studies": "History, geography, civics, map skills and Pakistan studies basics",
+        "Islamiat": "Quranic passages, Hadith, Seerah, beliefs, ethics and daily-life guidance (Ethics for non-Muslim students)",
+        "Computer": "Computer parts, operating systems, typing, word processing, internet safety, introduction to logic"
+      },
+      "certificate": "Institute progress report and programme completion certificate (not a board certificate)",
+      "fee_monthly": 4000,
+      "fee_admission": 3000,
+      "fee_registration": 1000,
+      "fee_materials": 4500,
+      "fee_exam": 2500,
+      "fee_lab": 0,
+      "fee_deposit": 3000,
+      "total_estimated_cost": 55000,
+      "due_at_joining": 15500,
+      "facets": {
+        "grade": 8,
+        "level": "school"
+      },
+      "aliases": [],
+      "batches": [
+        {
+          "name": "SCH-M",
+          "days": "Mon-Fri",
+          "start_time": "09:00",
+          "end_time": "11:30"
+        },
+        {
+          "name": "SCH-A",
+          "days": "Mon-Fri",
+          "start_time": "15:00",
+          "end_time": "17:30"
+        }
+      ],
+      "source_reference": "Section 3, SCH-08",
+      "source_page": 9,
+      "weekly_timetable": {
+        "Mon": [
+          "Maths",
+          "Science",
+          "English"
+        ],
+        "Tue": [
+          "Urdu",
+          "Maths",
+          "Science"
+        ],
+        "Wed": [
+          "English",
+          "Sindhi",
+          "Social Studies"
+        ],
+        "Thu": [
+          "Maths",
+          "Science",
+          "Islamiat"
+        ],
+        "Fri": [
+          "English",
+          "Computer",
+          "Maths"
+        ]
+      }
+    },
+    {
+      "code": "SCH-09S",
+      "name": "Grade 9 Science Group",
+      "group_name": "School Programmes",
+      "description": "Apply physics, chemistry and biology concepts in board-style questions • Perform and record prescribed practicals safely • Attempt full-length board pattern papers within time • Make an informed choice of intermediate group",
+      "eligibility": "Passed Grade 8",
+      "duration": "11 months",
+      "duration_months": 11,
+      "intake_dates": [
+        "2027-04-01"
+      ],
+      "subjects": [
+        "Physics",
+        "Chemistry",
+        "Biology",
+        "Mathematics",
+        "English",
+        "Urdu / Sindhi",
+        "Islamiat",
+        "Pakistan Studies"
+      ],
+      "syllabus": {
+        "Physics": "Physical quantities, kinematics, dynamics, turning effect of forces, gravitation, work and energy, properties of matter, heat",
+        "Chemistry": "Fundamentals of chemistry, atomic structure, periodic table, chemical bonding, states of matter, solutions, electrochemistry",
+        "Biology": "Introduction to biology, biodiversity, cells and tissues, cell cycle, enzymes, bioenergetics, nutrition, transport",
+        "Mathematics": "Sets, real and complex numbers, logarithms, algebraic expressions, factorisation, matrices, coordinate geometry, theorems",
+        "English": "Reading comprehension, tenses, parts of speech, vocabulary, paragraph, letter and essay writing",
+        "Urdu / Sindhi": "Nasar, nazm, grammar (qawaid), khulasa, tashreeh, letters and mazmoon",
+        "Islamiat": "Quranic passages, Hadith, Seerah, beliefs, ethics and daily-life guidance (Ethics for non-Muslim students)",
+        "Pakistan Studies": "Ideology of Pakistan, independence movement, constitution, geography, economy, foreign relations"
+      },
+      "certificate": "Institute progress report and programme completion certificate (not a board certificate)",
+      "fee_monthly": 5000,
+      "fee_admission": 3000,
+      "fee_registration": 1000,
+      "fee_materials": 5000,
+      "fee_exam": 3000,
+      "fee_lab": 2000,
+      "fee_deposit": 3000,
+      "total_estimated_cost": 69000,
+      "due_at_joining": 19000,
+      "facets": {
+        "grade": 9,
+        "stream": "science",
+        "level": "school"
+      },
+      "aliases": [],
+      "batches": [
+        {
+          "name": "SCH-M",
+          "days": "Mon-Fri",
+          "start_time": "09:00",
+          "end_time": "11:30"
+        },
+        {
+          "name": "SCH-A",
+          "days": "Mon-Fri",
+          "start_time": "15:00",
+          "end_time": "17:30"
+        }
+      ],
+      "source_reference": "Section 3, SCH-09S",
+      "source_page": 10,
+      "weekly_timetable": {
+        "Mon": [
+          "Maths",
+          "Physics",
+          "English"
+        ],
+        "Tue": [
+          "Chemistry",
+          "Biology",
+          "Urdu/Sindhi"
+        ],
+        "Wed": [
+          "Maths",
+          "Physics",
+          "Pak Studies"
+        ],
+        "Thu": [
+          "Chemistry",
+          "Biology",
+          "English"
+        ],
+        "Fri": [
+          "Maths",
+          "Physics",
+          "Islamiat"
+        ]
+      }
+    },
+    {
+      "code": "SCH-09G",
+      "name": "Grade 9 General Group",
+      "group_name": "School Programmes",
+      "description": "Handle practical arithmetic and basic algebra • Write structured answers in board format • Understand basic economic and civic ideas • Prepare for Commerce or Humanities studies",
+      "eligibility": "Passed Grade 8",
+      "duration": "11 months",
+      "duration_months": 11,
+      "intake_dates": [
+        "2027-04-01"
+      ],
+      "subjects": [
+        "General Mathematics",
+        "General Science",
+        "Economics and Civics",
+        "English",
+        "Urdu / Sindhi",
+        "Islamiat",
+        "Pakistan Studies"
+      ],
+      "syllabus": {
+        "General Mathematics": "Arithmetic, percentages, zakat and profit, basic algebra, mensuration, information handling",
+        "General Science": "Everyday science: health and diseases, energy, environment, matter, technology in daily life",
+        "Economics and Civics": "Basic economics, demand and supply, household budgeting, civics, institutions of Pakistan",
+        "English": "Reading comprehension, tenses, parts of speech, vocabulary, paragraph, letter and essay writing",
+        "Urdu / Sindhi": "Nasar, nazm, grammar (qawaid), khulasa, tashreeh, letters and mazmoon",
+        "Islamiat": "Quranic passages, Hadith, Seerah, beliefs, ethics and daily-life guidance (Ethics for non-Muslim students)",
+        "Pakistan Studies": "Ideology of Pakistan, independence movement, constitution, geography, economy, foreign relations"
+      },
+      "certificate": "Institute progress report and programme completion certificate (not a board certificate)",
+      "fee_monthly": 4500,
+      "fee_admission": 3000,
+      "fee_registration": 1000,
+      "fee_materials": 4500,
+      "fee_exam": 3000,
+      "fee_lab": 0,
+      "fee_deposit": 3000,
+      "total_estimated_cost": 61000,
+      "due_at_joining": 16000,
+      "facets": {
+        "grade": 9,
+        "stream": "general",
+        "level": "school"
+      },
+      "aliases": [],
+      "batches": [
+        {
+          "name": "SCH-M",
+          "days": "Mon-Fri",
+          "start_time": "09:00",
+          "end_time": "11:30"
+        },
+        {
+          "name": "SCH-A",
+          "days": "Mon-Fri",
+          "start_time": "15:00",
+          "end_time": "17:30"
+        }
+      ],
+      "source_reference": "Section 3, SCH-09G",
+      "source_page": 11,
+      "weekly_timetable": {
+        "Mon": [
+          "Gen. Maths",
+          "General Science",
+          "English"
+        ],
+        "Tue": [
+          "Economics & Civics",
+          "Urdu/Sindhi",
+          "Gen. Maths"
+        ],
+        "Wed": [
+          "Pak Studies",
+          "General Science",
+          "English"
+        ],
+        "Thu": [
+          "Gen. Maths",
+          "Economics & Civics",
+          "Islamiat"
+        ],
+        "Fri": [
+          "English",
+          "Urdu/Sindhi",
+          "Gen. Maths"
+        ]
+      }
+    },
+    {
+      "code": "SCH-10S",
+      "name": "Grade 10 Science Group",
+      "group_name": "School Programmes",
+      "description": "Apply physics, chemistry and biology concepts in board-style questions • Perform and record prescribed practicals safely • Attempt full-length board pattern papers within time • Make an informed choice of intermediate group",
+      "eligibility": "Passed Grade 9 in the same group",
+      "duration": "11 months",
+      "duration_months": 11,
+      "intake_dates": [
+        "2027-04-01"
+      ],
+      "subjects": [
+        "Physics",
+        "Chemistry",
+        "Biology",
+        "Mathematics",
+        "English",
+        "Urdu / Sindhi",
+        "Islamiat",
+        "Pakistan Studies"
+      ],
+      "syllabus": {
+        "Physics": "Oscillations and waves, sound, optics, electrostatics, current electricity, electromagnetism, electronics, nuclear physics",
+        "Chemistry": "Chemical equilibrium, acids, bases and salts, organic chemistry, hydrocarbons, biochemistry, environmental chemistry",
+        "Biology": "Gaseous exchange, homeostasis, coordination, support and movement, reproduction, inheritance, biotechnology",
+        "Mathematics": "Quadratic equations, variation, partial fractions, sets and functions, statistics, trigonometry, circle theorems",
+        "English": "Reading comprehension, tenses, parts of speech, vocabulary, paragraph, letter and essay writing",
+        "Urdu / Sindhi": "Nasar, nazm, grammar (qawaid), khulasa, tashreeh, letters and mazmoon",
+        "Islamiat": "Quranic passages, Hadith, Seerah, beliefs, ethics and daily-life guidance (Ethics for non-Muslim students)",
+        "Pakistan Studies": "Ideology of Pakistan, independence movement, constitution, geography, economy, foreign relations"
+      },
+      "certificate": "Institute progress report and programme completion certificate (not a board certificate)",
+      "fee_monthly": 5500,
+      "fee_admission": 3000,
+      "fee_registration": 1000,
+      "fee_materials": 5000,
+      "fee_exam": 3000,
+      "fee_lab": 2000,
+      "fee_deposit": 3000,
+      "total_estimated_cost": 74500,
+      "due_at_joining": 19500,
+      "facets": {
+        "grade": 10,
+        "stream": "science",
+        "level": "school"
+      },
+      "aliases": [],
+      "batches": [
+        {
+          "name": "SCH-M",
+          "days": "Mon-Fri",
+          "start_time": "09:00",
+          "end_time": "11:30"
+        },
+        {
+          "name": "SCH-A",
+          "days": "Mon-Fri",
+          "start_time": "15:00",
+          "end_time": "17:30"
+        }
+      ],
+      "source_reference": "Section 3, SCH-10S",
+      "source_page": 12,
+      "weekly_timetable": {
+        "Mon": [
+          "Maths",
+          "Physics",
+          "English"
+        ],
+        "Tue": [
+          "Chemistry",
+          "Biology",
+          "Urdu/Sindhi"
+        ],
+        "Wed": [
+          "Maths",
+          "Physics",
+          "Pak Studies"
+        ],
+        "Thu": [
+          "Chemistry",
+          "Biology",
+          "English"
+        ],
+        "Fri": [
+          "Maths",
+          "Physics",
+          "Islamiat"
+        ]
+      }
+    },
+    {
+      "code": "SCH-10G",
+      "name": "Grade 10 General Group",
+      "group_name": "School Programmes",
+      "description": "Handle practical arithmetic and basic algebra • Write structured answers in board format • Understand basic economic and civic ideas • Prepare for Commerce or Humanities studies",
+      "eligibility": "Passed Grade 9 in the same group",
+      "duration": "11 months",
+      "duration_months": 11,
+      "intake_dates": [
+        "2027-04-01"
+      ],
+      "subjects": [
+        "General Mathematics",
+        "General Science",
+        "Economics and Civics",
+        "English",
+        "Urdu / Sindhi",
+        "Islamiat",
+        "Pakistan Studies"
+      ],
+      "syllabus": {
+        "General Mathematics": "Arithmetic, percentages, zakat and profit, basic algebra, mensuration, information handling",
+        "General Science": "Everyday science: health and diseases, energy, environment, matter, technology in daily life",
+        "Economics and Civics": "Basic economics, demand and supply, household budgeting, civics, institutions of Pakistan",
+        "English": "Reading comprehension, tenses, parts of speech, vocabulary, paragraph, letter and essay writing",
+        "Urdu / Sindhi": "Nasar, nazm, grammar (qawaid), khulasa, tashreeh, letters and mazmoon",
+        "Islamiat": "Quranic passages, Hadith, Seerah, beliefs, ethics and daily-life guidance (Ethics for non-Muslim students)",
+        "Pakistan Studies": "Ideology of Pakistan, independence movement, constitution, geography, economy, foreign relations"
+      },
+      "certificate": "Institute progress report and programme completion certificate (not a board certificate)",
+      "fee_monthly": 5000,
+      "fee_admission": 3000,
+      "fee_registration": 1000,
+      "fee_materials": 4500,
+      "fee_exam": 3000,
+      "fee_lab": 0,
+      "fee_deposit": 3000,
+      "total_estimated_cost": 66500,
+      "due_at_joining": 16500,
+      "facets": {
+        "grade": 10,
+        "stream": "general",
+        "level": "school"
+      },
+      "aliases": [],
+      "batches": [
+        {
+          "name": "SCH-M",
+          "days": "Mon-Fri",
+          "start_time": "09:00",
+          "end_time": "11:30"
+        },
+        {
+          "name": "SCH-A",
+          "days": "Mon-Fri",
+          "start_time": "15:00",
+          "end_time": "17:30"
+        }
+      ],
+      "source_reference": "Section 3, SCH-10G",
+      "source_page": 13,
+      "weekly_timetable": {
+        "Mon": [
+          "Gen. Maths",
+          "General Science",
+          "English"
+        ],
+        "Tue": [
+          "Economics & Civics",
+          "Urdu/Sindhi",
+          "Gen. Maths"
+        ],
+        "Wed": [
+          "Pak Studies",
+          "General Science",
+          "English"
+        ],
+        "Thu": [
+          "Gen. Maths",
+          "Economics & Civics",
+          "Islamiat"
+        ],
+        "Fri": [
+          "English",
+          "Urdu/Sindhi",
+          "Gen. Maths"
+        ]
+      }
+    },
+    {
+      "code": "INT-11PM",
+      "name": "First Year Pre-Medical",
+      "group_name": "Intermediate Programmes",
+      "description": "Master the current BIEK syllabus for the group • Attempt numericals, MCQs and long answers in board pattern • Manage time using full mock papers • Choose suitable university and career pathways",
+      "eligibility": "Matric Science with Biology, minimum 50%",
+      "duration": "10 months",
+      "duration_months": 10,
+      "intake_dates": [
+        "2027-08-02"
+      ],
+      "subjects": [
+        "Biology",
+        "Chemistry",
+        "Physics",
+        "English",
+        "Urdu",
+        "Islamiat"
+      ],
+      "syllabus": {
+        "Biology": "Cell biology, biomolecules, enzymes, classification, viruses, prokaryotes, plant and animal diversity, bioenergetics, nutrition, transport",
+        "Chemistry": "Stoichiometry, atomic structure, bonding, gases, liquids and solids, chemical equilibrium, kinetics, thermochemistry, electrochemistry",
+        "Physics": "Measurements, vectors, motion, work and energy, circular motion, fluid dynamics, oscillations, waves, optics, thermodynamics",
+        "English": "Prescribed prose and poetry, grammar, voice and narration, applications, essays, precis",
+        "Urdu": "Nasar, nazm, grammar (qawaid), khulasa, tashreeh, letters and mazmoon",
+        "Islamiat": "Quranic passages, Hadith, Seerah, beliefs, ethics and daily-life guidance (Ethics for non-Muslim students)"
+      },
+      "certificate": "Institute progress report and programme completion certificate (not a board certificate)",
+      "fee_monthly": 6500,
+      "fee_admission": 5000,
+      "fee_registration": 1500,
+      "fee_materials": 6000,
+      "fee_exam": 4000,
+      "fee_lab": 3000,
+      "fee_deposit": 5000,
+      "total_estimated_cost": 84500,
+      "due_at_joining": 27000,
+      "facets": {
+        "grade": 11,
+        "stream": "premedical",
+        "level": "intermediate"
+      },
+      "aliases": [],
+      "batches": [
+        {
+          "name": "INT-M",
+          "days": "Mon-Fri",
+          "start_time": "08:00",
+          "end_time": "11:00"
+        },
+        {
+          "name": "INT-A",
+          "days": "Mon-Fri",
+          "start_time": "14:00",
+          "end_time": "17:00"
+        },
+        {
+          "name": "INT-E",
+          "days": "Mon-Fri",
+          "start_time": "17:30",
+          "end_time": "20:30"
+        }
+      ],
+      "source_reference": "Section 3, INT-11PM",
+      "source_page": 14,
+      "weekly_timetable": {
+        "Mon": [
+          "Biology",
+          "Chemistry",
+          "English"
+        ],
+        "Tue": [
+          "Physics",
+          "Biology",
+          "Urdu"
+        ],
+        "Wed": [
+          "Chemistry",
+          "Physics",
+          "Islamiat"
+        ],
+        "Thu": [
+          "Biology",
+          "Chemistry",
+          "English"
+        ],
+        "Fri": [
+          "Physics",
+          "Biology",
+          "Urdu"
+        ]
+      }
+    },
+    {
+      "code": "INT-11PE",
+      "name": "First Year Pre-Engineering",
+      "group_name": "Intermediate Programmes",
+      "description": "Master the current BIEK syllabus for the group • Attempt numericals, MCQs and long answers in board pattern • Manage time using full mock papers • Choose suitable university and career pathways",
+      "eligibility": "Matric Science, minimum 50%",
+      "duration": "10 months",
+      "duration_months": 10,
+      "intake_dates": [
+        "2027-08-02"
+      ],
+      "subjects": [
+        "Mathematics",
+        "Chemistry",
+        "Physics",
+        "English",
+        "Urdu",
+        "Islamiat"
+      ],
+      "syllabus": {
+        "Mathematics": "Number systems, sets, matrices, quadratic equations, sequences, permutations, probability, binomial theorem, trigonometry",
+        "Chemistry": "Stoichiometry, atomic structure, bonding, gases, liquids and solids, chemical equilibrium, kinetics, thermochemistry, electrochemistry",
+        "Physics": "Measurements, vectors, motion, work and energy, circular motion, fluid dynamics, oscillations, waves, optics, thermodynamics",
+        "English": "Prescribed prose and poetry, grammar, voice and narration, applications, essays, precis",
+        "Urdu": "Nasar, nazm, grammar (qawaid), khulasa, tashreeh, letters and mazmoon",
+        "Islamiat": "Quranic passages, Hadith, Seerah, beliefs, ethics and daily-life guidance (Ethics for non-Muslim students)"
+      },
+      "certificate": "Institute progress report and programme completion certificate (not a board certificate)",
+      "fee_monthly": 6500,
+      "fee_admission": 5000,
+      "fee_registration": 1500,
+      "fee_materials": 6000,
+      "fee_exam": 4000,
+      "fee_lab": 3000,
+      "fee_deposit": 5000,
+      "total_estimated_cost": 84500,
+      "due_at_joining": 27000,
+      "facets": {
+        "grade": 11,
+        "stream": "preengineering",
+        "level": "intermediate"
+      },
+      "aliases": [],
+      "batches": [
+        {
+          "name": "INT-M",
+          "days": "Mon-Fri",
+          "start_time": "08:00",
+          "end_time": "11:00"
+        },
+        {
+          "name": "INT-A",
+          "days": "Mon-Fri",
+          "start_time": "14:00",
+          "end_time": "17:00"
+        },
+        {
+          "name": "INT-E",
+          "days": "Mon-Fri",
+          "start_time": "17:30",
+          "end_time": "20:30"
+        }
+      ],
+      "source_reference": "Section 3, INT-11PE",
+      "source_page": 15,
+      "weekly_timetable": {
+        "Mon": [
+          "Mathematics",
+          "Chemistry",
+          "English"
+        ],
+        "Tue": [
+          "Physics",
+          "Mathematics",
+          "Urdu"
+        ],
+        "Wed": [
+          "Chemistry",
+          "Physics",
+          "Islamiat"
+        ],
+        "Thu": [
+          "Mathematics",
+          "Chemistry",
+          "English"
+        ],
+        "Fri": [
+          "Physics",
+          "Mathematics",
+          "Urdu"
+        ]
+      }
+    },
+    {
+      "code": "INT-11CS",
+      "name": "First Year Computer Science",
+      "group_name": "Intermediate Programmes",
+      "description": "Master the current BIEK syllabus for the group • Attempt numericals, MCQs and long answers in board pattern • Manage time using full mock papers • Choose suitable university and career pathways",
+      "eligibility": "Matric Science with Mathematics, minimum 45%",
+      "duration": "10 months",
+      "duration_months": 10,
+      "intake_dates": [
+        "2027-08-02"
+      ],
+      "subjects": [
+        "Computer Science",
+        "Mathematics",
+        "Physics",
+        "English",
+        "Urdu",
+        "Islamiat"
+      ],
+      "syllabus": {
+        "Computer Science": "Computer systems, hardware and software, networks, data communication, operating systems, office tools, security",
+        "Mathematics": "Number systems, sets, matrices, quadratic equations, sequences, permutations, probability, binomial theorem, trigonometry",
+        "Physics": "Measurements, vectors, motion, work and energy, circular motion, fluid dynamics, oscillations, waves, optics, thermodynamics",
+        "English": "Prescribed prose and poetry, grammar, voice and narration, applications, essays, precis",
+        "Urdu": "Nasar, nazm, grammar (qawaid), khulasa, tashreeh, letters and mazmoon",
+        "Islamiat": "Quranic passages, Hadith, Seerah, beliefs, ethics and daily-life guidance (Ethics for non-Muslim students)"
+      },
+      "certificate": "Institute progress report and programme completion certificate (not a board certificate)",
+      "fee_monthly": 6000,
+      "fee_admission": 5000,
+      "fee_registration": 1500,
+      "fee_materials": 6000,
+      "fee_exam": 4000,
+      "fee_lab": 3000,
+      "fee_deposit": 5000,
+      "total_estimated_cost": 79500,
+      "due_at_joining": 26500,
+      "facets": {
+        "grade": 11,
+        "stream": "computerscience",
+        "level": "intermediate"
+      },
+      "aliases": [],
+      "batches": [
+        {
+          "name": "INT-M",
+          "days": "Mon-Fri",
+          "start_time": "08:00",
+          "end_time": "11:00"
+        },
+        {
+          "name": "INT-A",
+          "days": "Mon-Fri",
+          "start_time": "14:00",
+          "end_time": "17:00"
+        },
+        {
+          "name": "INT-E",
+          "days": "Mon-Fri",
+          "start_time": "17:30",
+          "end_time": "20:30"
+        }
+      ],
+      "source_reference": "Section 3, INT-11CS",
+      "source_page": 16,
+      "weekly_timetable": {
+        "Mon": [
+          "Computer Science",
+          "Mathematics",
+          "English"
+        ],
+        "Tue": [
+          "Physics",
+          "Computer Science",
+          "Urdu"
+        ],
+        "Wed": [
+          "Mathematics",
+          "Physics",
+          "Islamiat"
+        ],
+        "Thu": [
+          "Computer Science",
+          "Mathematics",
+          "English"
+        ],
+        "Fri": [
+          "Physics",
+          "Computer Science",
+          "Urdu"
+        ]
+      }
+    },
+    {
+      "code": "INT-12PM",
+      "name": "Second Year Pre-Medical",
+      "group_name": "Intermediate Programmes",
+      "description": "Master the current BIEK syllabus for the group • Attempt numericals, MCQs and long answers in board pattern • Manage time using full mock papers • Choose suitable university and career pathways",
+      "eligibility": "Appeared in or passed First Year Pre-Medical",
+      "duration": "10 months",
+      "duration_months": 10,
+      "intake_dates": [
+        "2027-08-02"
+      ],
+      "subjects": [
+        "Biology",
+        "Chemistry",
+        "Physics",
+        "English",
+        "Urdu",
+        "Pakistan Studies"
+      ],
+      "syllabus": {
+        "Biology": "Homeostasis, support and movement, coordination, reproduction, growth, chromosomes and DNA, genetics, evolution, ecology",
+        "Chemistry": "Periodic trends, s, p and d-block elements, organic nomenclature, hydrocarbons, alkyl halides, alcohols, aldehydes, acids, macromolecules",
+        "Physics": "Electrostatics, current electricity, electromagnetism, electromagnetic induction, alternating current, solids, electronics, modern and nuclear physics",
+        "English": "Prescribed prose and poetry, grammar, voice and narration, applications, essays, precis",
+        "Urdu": "Nasar, nazm, grammar (qawaid), khulasa, tashreeh, letters and mazmoon",
+        "Pakistan Studies": "Ideology of Pakistan, independence movement, constitution, geography, economy, foreign relations"
+      },
+      "certificate": "Institute progress report and programme completion certificate (not a board certificate)",
+      "fee_monthly": 7000,
+      "fee_admission": 5000,
+      "fee_registration": 1500,
+      "fee_materials": 6000,
+      "fee_exam": 4000,
+      "fee_lab": 3000,
+      "fee_deposit": 5000,
+      "total_estimated_cost": 89500,
+      "due_at_joining": 27500,
+      "facets": {
+        "grade": 12,
+        "stream": "premedical",
+        "level": "intermediate"
+      },
+      "aliases": [],
+      "batches": [
+        {
+          "name": "INT-M",
+          "days": "Mon-Fri",
+          "start_time": "08:00",
+          "end_time": "11:00"
+        },
+        {
+          "name": "INT-A",
+          "days": "Mon-Fri",
+          "start_time": "14:00",
+          "end_time": "17:00"
+        },
+        {
+          "name": "INT-E",
+          "days": "Mon-Fri",
+          "start_time": "17:30",
+          "end_time": "20:30"
+        }
+      ],
+      "source_reference": "Section 3, INT-12PM",
+      "source_page": 17,
+      "weekly_timetable": {
+        "Mon": [
+          "Biology",
+          "Chemistry",
+          "English"
+        ],
+        "Tue": [
+          "Physics",
+          "Biology",
+          "Urdu"
+        ],
+        "Wed": [
+          "Chemistry",
+          "Physics",
+          "Pakistan Studies"
+        ],
+        "Thu": [
+          "Biology",
+          "Chemistry",
+          "English"
+        ],
+        "Fri": [
+          "Physics",
+          "Biology",
+          "Urdu"
+        ]
+      }
+    },
+    {
+      "code": "INT-12PE",
+      "name": "Second Year Pre-Engineering",
+      "group_name": "Intermediate Programmes",
+      "description": "Master the current BIEK syllabus for the group • Attempt numericals, MCQs and long answers in board pattern • Manage time using full mock papers • Choose suitable university and career pathways",
+      "eligibility": "Appeared in or passed First Year Pre-Engineering",
+      "duration": "10 months",
+      "duration_months": 10,
+      "intake_dates": [
+        "2027-08-02"
+      ],
+      "subjects": [
+        "Mathematics",
+        "Chemistry",
+        "Physics",
+        "English",
+        "Urdu",
+        "Pakistan Studies"
+      ],
+      "syllabus": {
+        "Mathematics": "Functions and limits, differentiation, integration, analytic geometry, conic sections, vectors, differential equations",
+        "Chemistry": "Periodic trends, s, p and d-block elements, organic nomenclature, hydrocarbons, alkyl halides, alcohols, aldehydes, acids, macromolecules",
+        "Physics": "Electrostatics, current electricity, electromagnetism, electromagnetic induction, alternating current, solids, electronics, modern and nuclear physics",
+        "English": "Prescribed prose and poetry, grammar, voice and narration, applications, essays, precis",
+        "Urdu": "Nasar, nazm, grammar (qawaid), khulasa, tashreeh, letters and mazmoon",
+        "Pakistan Studies": "Ideology of Pakistan, independence movement, constitution, geography, economy, foreign relations"
+      },
+      "certificate": "Institute progress report and programme completion certificate (not a board certificate)",
+      "fee_monthly": 7000,
+      "fee_admission": 5000,
+      "fee_registration": 1500,
+      "fee_materials": 6000,
+      "fee_exam": 4000,
+      "fee_lab": 3000,
+      "fee_deposit": 5000,
+      "total_estimated_cost": 89500,
+      "due_at_joining": 27500,
+      "facets": {
+        "grade": 12,
+        "stream": "preengineering",
+        "level": "intermediate"
+      },
+      "aliases": [],
+      "batches": [
+        {
+          "name": "INT-M",
+          "days": "Mon-Fri",
+          "start_time": "08:00",
+          "end_time": "11:00"
+        },
+        {
+          "name": "INT-A",
+          "days": "Mon-Fri",
+          "start_time": "14:00",
+          "end_time": "17:00"
+        },
+        {
+          "name": "INT-E",
+          "days": "Mon-Fri",
+          "start_time": "17:30",
+          "end_time": "20:30"
+        }
+      ],
+      "source_reference": "Section 3, INT-12PE",
+      "source_page": 18,
+      "weekly_timetable": {
+        "Mon": [
+          "Mathematics",
+          "Chemistry",
+          "English"
+        ],
+        "Tue": [
+          "Physics",
+          "Mathematics",
+          "Urdu"
+        ],
+        "Wed": [
+          "Chemistry",
+          "Physics",
+          "Pakistan Studies"
+        ],
+        "Thu": [
+          "Mathematics",
+          "Chemistry",
+          "English"
+        ],
+        "Fri": [
+          "Physics",
+          "Mathematics",
+          "Urdu"
+        ]
+      }
+    },
+    {
+      "code": "INT-12CS",
+      "name": "Second Year Computer Science",
+      "group_name": "Intermediate Programmes",
+      "description": "Master the current BIEK syllabus for the group • Attempt numericals, MCQs and long answers in board pattern • Manage time using full mock papers • Choose suitable university and career pathways",
+      "eligibility": "Appeared in or passed First Year Computer Science",
+      "duration": "10 months",
+      "duration_months": 10,
+      "intake_dates": [
+        "2027-08-02"
+      ],
+      "subjects": [
+        "Computer Science",
+        "Mathematics",
+        "Statistics",
+        "English",
+        "Urdu",
+        "Pakistan Studies"
+      ],
+      "syllabus": {
+        "Computer Science": "Programming in C language, control structures, arrays, functions, file handling, databases",
+        "Mathematics": "Functions and limits, differentiation, integration, analytic geometry, conic sections, vectors, differential equations",
+        "Statistics": "Probability, random variables, distributions, sampling, estimation, hypothesis testing",
+        "English": "Prescribed prose and poetry, grammar, voice and narration, applications, essays, precis",
+        "Urdu": "Nasar, nazm, grammar (qawaid), khulasa, tashreeh, letters and mazmoon",
+        "Pakistan Studies": "Ideology of Pakistan, independence movement, constitution, geography, economy, foreign relations"
+      },
+      "certificate": "Institute progress report and programme completion certificate (not a board certificate)",
+      "fee_monthly": 6500,
+      "fee_admission": 5000,
+      "fee_registration": 1500,
+      "fee_materials": 6000,
+      "fee_exam": 4000,
+      "fee_lab": 3000,
+      "fee_deposit": 5000,
+      "total_estimated_cost": 84500,
+      "due_at_joining": 27000,
+      "facets": {
+        "grade": 12,
+        "stream": "computerscience",
+        "level": "intermediate"
+      },
+      "aliases": [],
+      "batches": [
+        {
+          "name": "INT-M",
+          "days": "Mon-Fri",
+          "start_time": "08:00",
+          "end_time": "11:00"
+        },
+        {
+          "name": "INT-A",
+          "days": "Mon-Fri",
+          "start_time": "14:00",
+          "end_time": "17:00"
+        },
+        {
+          "name": "INT-E",
+          "days": "Mon-Fri",
+          "start_time": "17:30",
+          "end_time": "20:30"
+        }
+      ],
+      "source_reference": "Section 3, INT-12CS",
+      "source_page": 19,
+      "weekly_timetable": {
+        "Mon": [
+          "Computer Science",
+          "Mathematics",
+          "English"
+        ],
+        "Tue": [
+          "Statistics",
+          "Computer Science",
+          "Urdu"
+        ],
+        "Wed": [
+          "Mathematics",
+          "Statistics",
+          "Pakistan Studies"
+        ],
+        "Thu": [
+          "Computer Science",
+          "Mathematics",
+          "English"
+        ],
+        "Fri": [
+          "Statistics",
+          "Computer Science",
+          "Urdu"
+        ]
+      }
+    },
+    {
+      "code": "COM-11",
+      "name": "First Year Commerce",
+      "group_name": "Commerce Group",
+      "description": "Master the current BIEK syllabus for the group • Attempt numericals, MCQs and long answers in board pattern • Manage time using full mock papers • Choose suitable university and career pathways",
+      "eligibility": "Matric (any group), minimum 45%",
+      "duration": "10 months",
+      "duration_months": 10,
+      "intake_dates": [
+        "2027-08-02"
+      ],
+      "subjects": [
+        "Principles of Accounting",
+        "Principles of Commerce",
+        "Economics",
+        "Business Mathematics",
+        "English",
+        "Urdu",
+        "Islamiat"
+      ],
+      "syllabus": {
+        "Principles of Accounting": "Accounting equation, journal, ledger, trial balance, cash book, bank reconciliation, depreciation, final accounts",
+        "Principles of Commerce": "Forms of business, trade, sole proprietorship, partnership, companies, management basics",
+        "Economics": "Microeconomics, consumer behaviour, markets, national income, money and public finance",
+        "Business Mathematics": "Arithmetic, percentages, zakat and profit, basic algebra, mensuration, information handling",
+        "English": "Prescribed prose and poetry, grammar, voice and narration, applications, essays, precis",
+        "Urdu": "Nasar, nazm, grammar (qawaid), khulasa, tashreeh, letters and mazmoon",
+        "Islamiat": "Quranic passages, Hadith, Seerah, beliefs, ethics and daily-life guidance (Ethics for non-Muslim students)"
+      },
+      "certificate": "Institute progress report and programme completion certificate (not a board certificate)",
+      "fee_monthly": 5000,
+      "fee_admission": 5000,
+      "fee_registration": 1500,
+      "fee_materials": 5000,
+      "fee_exam": 4000,
+      "fee_lab": 0,
+      "fee_deposit": 5000,
+      "total_estimated_cost": 65500,
+      "due_at_joining": 21500,
+      "facets": {
+        "grade": 11,
+        "stream": "commerce",
+        "level": "intermediate"
+      },
+      "aliases": [],
+      "batches": [
+        {
+          "name": "INT-M",
+          "days": "Mon-Fri",
+          "start_time": "08:00",
+          "end_time": "11:00"
+        },
+        {
+          "name": "INT-A",
+          "days": "Mon-Fri",
+          "start_time": "14:00",
+          "end_time": "17:00"
+        },
+        {
+          "name": "INT-E",
+          "days": "Mon-Fri",
+          "start_time": "17:30",
+          "end_time": "20:30"
+        }
+      ],
+      "source_reference": "Section 3, COM-11",
+      "source_page": 20,
+      "weekly_timetable": {
+        "Mon": [
+          "Principles of Accounting",
+          "Principles of Commerce",
+          "English"
+        ],
+        "Tue": [
+          "Economics",
+          "Business Mathematics",
+          "Urdu"
+        ],
+        "Wed": [
+          "Principles of Accounting",
+          "Principles of Commerce",
+          "Islamiat"
+        ],
+        "Thu": [
+          "Economics",
+          "Business Mathematics",
+          "English"
+        ],
+        "Fri": [
+          "Principles of Accounting",
+          "Principles of Commerce",
+          "Urdu"
+        ]
+      }
+    },
+    {
+      "code": "COM-12",
+      "name": "Second Year Commerce",
+      "group_name": "Commerce Group",
+      "description": "Master the current BIEK syllabus for the group • Attempt numericals, MCQs and long answers in board pattern • Manage time using full mock papers • Choose suitable university and career pathways",
+      "eligibility": "Appeared in or passed First Year Commerce",
+      "duration": "10 months",
+      "duration_months": 10,
+      "intake_dates": [
+        "2027-08-02"
+      ],
+      "subjects": [
+        "Advanced Accounting",
+        "Statistics",
+        "Banking",
+        "Commercial Geography",
+        "English",
+        "Urdu",
+        "Pakistan Studies"
+      ],
+      "syllabus": {
+        "Advanced Accounting": "Partnership accounts, company accounts, shares, non-profit organisations, consignment and joint ventures",
+        "Statistics": "Probability, random variables, distributions, sampling, estimation, hypothesis testing",
+        "Banking": "Money, commercial banking, central banking, negotiable instruments, Islamic banking basics",
+        "Commercial Geography": "Commercial geography: resources, agriculture, industry, transport and trade of Pakistan",
+        "English": "Prescribed prose and poetry, grammar, voice and narration, applications, essays, precis",
+        "Urdu": "Nasar, nazm, grammar (qawaid), khulasa, tashreeh, letters and mazmoon",
+        "Pakistan Studies": "Ideology of Pakistan, independence movement, constitution, geography, economy, foreign relations"
+      },
+      "certificate": "Institute progress report and programme completion certificate (not a board certificate)",
+      "fee_monthly": 5500,
+      "fee_admission": 5000,
+      "fee_registration": 1500,
+      "fee_materials": 5000,
+      "fee_exam": 4000,
+      "fee_lab": 0,
+      "fee_deposit": 5000,
+      "total_estimated_cost": 70500,
+      "due_at_joining": 22000,
+      "facets": {
+        "grade": 12,
+        "stream": "commerce",
+        "level": "intermediate"
+      },
+      "aliases": [],
+      "batches": [
+        {
+          "name": "INT-M",
+          "days": "Mon-Fri",
+          "start_time": "08:00",
+          "end_time": "11:00"
+        },
+        {
+          "name": "INT-A",
+          "days": "Mon-Fri",
+          "start_time": "14:00",
+          "end_time": "17:00"
+        },
+        {
+          "name": "INT-E",
+          "days": "Mon-Fri",
+          "start_time": "17:30",
+          "end_time": "20:30"
+        }
+      ],
+      "source_reference": "Section 3, COM-12",
+      "source_page": 21,
+      "weekly_timetable": {
+        "Mon": [
+          "Advanced Accounting",
+          "Statistics",
+          "English"
+        ],
+        "Tue": [
+          "Banking",
+          "Commercial Geography",
+          "Urdu"
+        ],
+        "Wed": [
+          "Advanced Accounting",
+          "Statistics",
+          "Pakistan Studies"
+        ],
+        "Thu": [
+          "Banking",
+          "Commercial Geography",
+          "English"
+        ],
+        "Fri": [
+          "Advanced Accounting",
+          "Statistics",
+          "Urdu"
+        ]
+      }
+    },
+    {
+      "code": "TST-MD",
+      "name": "MDCAT Foundation Preparation",
+      "group_name": "Additional Programmes",
+      "description": "Revise core concepts for entry-test style MCQs • Improve speed and accuracy under timed conditions • Identify weak areas from mock analysis",
+      "eligibility": "Second Year Pre-Medical appearing or completed (FSc or equivalent)",
+      "duration": "3 months",
+      "duration_months": 3,
+      "intake_dates": [
+        "2027-07-05"
+      ],
+      "subjects": [
+        "Biology",
+        "Chemistry",
+        "Physics",
+        "English",
+        "Logical Reasoning"
+      ],
+      "syllabus": {
+        "Biology": "Cell biology, biomolecules, enzymes, classification, viruses, prokaryotes, plant and animal diversity, bioenergetics, nutrition, transport, Homeostasis, support and movement, coordination, reproduction, growth, chromosomes and DNA, genetics, evolution, ecology",
+        "Chemistry": "Stoichiometry, atomic structure, bonding, gases, liquids and solids, chemical equilibrium, kinetics, thermochemistry, electrochemistry, organic chemistry",
+        "Physics": "Measurements, vectors, motion, work and energy, circular motion, fluid dynamics, oscillations, waves, optics, thermodynamics, Electrostatics, current electricity, electromagnetism, electromagnetic induction, alternating current, solids, electronics, modern and nuclear physics",
+        "English": "Vocabulary, sentence correction, comprehension",
+        "Logical Reasoning": "Patterns, deduction, cause and effect"
+      },
+      "certificate": "SYNCX completion certificate (75% attendance and 50% in final mock)",
+      "fee_monthly": 9000,
+      "fee_admission": 2000,
+      "fee_registration": 1000,
+      "fee_materials": 6000,
+      "fee_exam": 3000,
+      "fee_lab": 0,
+      "fee_deposit": 0,
+      "total_estimated_cost": 39000,
+      "due_at_joining": 18000,
+      "facets": {},
+      "aliases": [
+        "mdcat",
+        "medical entry test",
+        "mdcat preparation"
+      ],
+      "batches": [
+        {
+          "name": "TST-E",
+          "days": "Mon, Wed, Fri",
+          "start_time": "18:00",
+          "end_time": "20:40"
+        },
+        {
+          "name": "TST-W",
+          "days": "Sat, Sun",
+          "start_time": "09:00",
+          "end_time": "13:00"
+        }
+      ],
+      "source_reference": "Section 3, TST-MD",
+      "source_page": 22
+    },
+    {
+      "code": "TST-EC",
+      "name": "ECAT Foundation Preparation",
+      "group_name": "Additional Programmes",
+      "description": "Solve engineering entry-test MCQs efficiently • Use shortcuts with understanding • Build exam temperament through mocks",
+      "eligibility": "Second Year Pre-Engineering or Computer Science appearing or completed",
+      "duration": "3 months",
+      "duration_months": 3,
+      "intake_dates": [
+        "2027-07-05"
+      ],
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry or Computer Science",
+        "English"
+      ],
+      "syllabus": {
+        "Mathematics": "Number systems, sets, matrices, quadratic equations, sequences, permutations, probability, binomial theorem, trigonometry, Functions and limits, differentiation, integration, analytic geometry, conic sections, vectors, differential equations",
+        "Physics": "Measurements, vectors, motion, work and energy, circular motion, fluid dynamics, oscillations, waves, optics, thermodynamics, Electrostatics, current electricity, electromagnetism, electromagnetic induction, alternating current, solids, electronics, modern and nuclear physics",
+        "Chemistry or Computer Science": "Selected according to the student’s intermediate group",
+        "English": "Vocabulary, grammar, comprehension"
+      },
+      "certificate": "SYNCX completion certificate (75% attendance and 50% in final mock)",
+      "fee_monthly": 8500,
+      "fee_admission": 2000,
+      "fee_registration": 1000,
+      "fee_materials": 6000,
+      "fee_exam": 3000,
+      "fee_lab": 0,
+      "fee_deposit": 0,
+      "total_estimated_cost": 37500,
+      "due_at_joining": 17500,
+      "facets": {},
+      "aliases": [
+        "ecat",
+        "engineering entry test",
+        "ecat preparation"
+      ],
+      "batches": [
+        {
+          "name": "TST-E",
+          "days": "Mon, Wed, Fri",
+          "start_time": "18:00",
+          "end_time": "20:40"
+        },
+        {
+          "name": "TST-W",
+          "days": "Sat, Sun",
+          "start_time": "09:00",
+          "end_time": "13:00"
+        }
+      ],
+      "source_reference": "Section 3, TST-EC",
+      "source_page": 23
+    },
+    {
+      "code": "LNG-ENG",
+      "name": "English Language Course",
+      "group_name": "Additional Programmes",
+      "description": "Write accurate sentences and emails • Understand intermediate-level texts",
+      "eligibility": "Age 12 or above, able to read basic English",
+      "duration": "3 months",
+      "duration_months": 3,
+      "intake_dates": [
+        "2027-01-04",
+        "2027-04-05",
+        "2027-07-05",
+        "2027-10-04"
+      ],
+      "subjects": [
+        "Grammar",
+        "Reading",
+        "Writing"
+      ],
+      "syllabus": {
+        "Grammar": "Tenses, clauses, voice, narration, punctuation",
+        "Reading": "Comprehension, skimming, scanning, vocabulary",
+        "Writing": "Sentences, paragraphs, emails, applications, essays"
+      },
+      "certificate": "SYNCX completion certificate (75% attendance and 50% in final assessment)",
+      "fee_monthly": 3500,
+      "fee_admission": 1000,
+      "fee_registration": 500,
+      "fee_materials": 1500,
+      "fee_exam": 1000,
+      "fee_lab": 0,
+      "fee_deposit": 0,
+      "total_estimated_cost": 14500,
+      "due_at_joining": 6500,
+      "facets": {},
+      "aliases": [
+        "english language",
+        "english course",
+        "english language course"
+      ],
+      "batches": [
+        {
+          "name": "SC-M",
+          "days": "Mon, Wed, Fri",
+          "start_time": "10:00",
+          "end_time": "11:30"
+        },
+        {
+          "name": "SC-E",
+          "days": "Mon, Wed, Fri",
+          "start_time": "19:00",
+          "end_time": "20:30"
+        },
+        {
+          "name": "SC-W",
+          "days": "Sat, Sun",
+          "start_time": "14:00",
+          "end_time": "16:15"
+        }
+      ],
+      "source_reference": "Section 3, LNG-ENG",
+      "source_page": 24
+    },
+    {
+      "code": "LNG-SPK",
+      "name": "Spoken English",
+      "group_name": "Additional Programmes",
+      "description": "Hold everyday conversations with more confidence • Deliver a short presentation",
+      "eligibility": "Age 13 or above, basic reading ability",
+      "duration": "3 months",
+      "duration_months": 3,
+      "intake_dates": [
+        "2027-01-04",
+        "2027-04-05",
+        "2027-07-05",
+        "2027-10-04"
+      ],
+      "subjects": [
+        "Pronunciation",
+        "Conversation",
+        "Presentation"
+      ],
+      "syllabus": {
+        "Pronunciation": "Sounds, stress, intonation",
+        "Conversation": "Introductions, daily situations, telephone talk",
+        "Presentation": "Public speaking, group discussion, interview practice"
+      },
+      "certificate": "SYNCX completion certificate (75% attendance and 50% in final assessment)",
+      "fee_monthly": 4000,
+      "fee_admission": 1000,
+      "fee_registration": 500,
+      "fee_materials": 1500,
+      "fee_exam": 1000,
+      "fee_lab": 0,
+      "fee_deposit": 0,
+      "total_estimated_cost": 16000,
+      "due_at_joining": 7000,
+      "facets": {},
+      "aliases": [
+        "spoken english",
+        "english speaking",
+        "speaking english"
+      ],
+      "batches": [
+        {
+          "name": "SC-M",
+          "days": "Tue, Thu, Sat",
+          "start_time": "10:00",
+          "end_time": "11:30"
+        },
+        {
+          "name": "SC-E",
+          "days": "Tue, Thu, Sat",
+          "start_time": "19:00",
+          "end_time": "20:30"
+        },
+        {
+          "name": "SC-W",
+          "days": "Sat, Sun",
+          "start_time": "14:00",
+          "end_time": "16:15"
+        }
+      ],
+      "source_reference": "Section 3, LNG-SPK",
+      "source_page": 25
+    },
+    {
+      "code": "CMP-FUN",
+      "name": "Computer Fundamentals",
+      "group_name": "Additional Programmes",
+      "description": "Use a computer independently • Manage files and email safely",
+      "eligibility": "Age 10 or above, no prior experience",
+      "duration": "2 months",
+      "duration_months": 2,
+      "intake_dates": [
+        "2027-01-04",
+        "2027-04-05",
+        "2027-07-05",
+        "2027-10-04"
+      ],
+      "subjects": [
+        "Hardware and Windows",
+        "Internet",
+        "Typing"
+      ],
+      "syllabus": {
+        "Hardware and Windows": "Parts, files, folders, settings",
+        "Internet": "Browsing, email, online safety",
+        "Typing": "Keyboard skills and speed practice"
+      },
+      "certificate": "SYNCX completion certificate (75% attendance and 50% in final assessment)",
+      "fee_monthly": 3000,
+      "fee_admission": 1000,
+      "fee_registration": 500,
+      "fee_materials": 1000,
+      "fee_exam": 1000,
+      "fee_lab": 1500,
+      "fee_deposit": 0,
+      "total_estimated_cost": 11000,
+      "due_at_joining": 7000,
+      "facets": {},
+      "aliases": [
+        "computer fundamentals",
+        "basic computer",
+        "computer basics"
+      ],
+      "batches": [
+        {
+          "name": "SC-M",
+          "days": "Mon, Wed, Fri",
+          "start_time": "10:00",
+          "end_time": "11:30"
+        },
+        {
+          "name": "SC-E",
+          "days": "Mon, Wed, Fri",
+          "start_time": "19:00",
+          "end_time": "20:30"
+        },
+        {
+          "name": "SC-W",
+          "days": "Sat, Sun",
+          "start_time": "14:00",
+          "end_time": "16:15"
+        }
+      ],
+      "source_reference": "Section 3, CMP-FUN",
+      "source_page": 26
+    },
+    {
+      "code": "CMP-OFF",
+      "name": "MS Office",
+      "group_name": "Additional Programmes",
+      "description": "Produce office documents and reports • Build spreadsheets with formulas",
+      "eligibility": "Basic computer use",
+      "duration": "2 months",
+      "duration_months": 2,
+      "intake_dates": [
+        "2027-01-04",
+        "2027-04-05",
+        "2027-07-05",
+        "2027-10-04"
+      ],
+      "subjects": [
+        "Word",
+        "Excel",
+        "PowerPoint"
+      ],
+      "syllabus": {
+        "Word": "Formatting, tables, mail merge",
+        "Excel": "Formulas, functions, charts, sorting and filtering",
+        "PowerPoint": "Slide design, transitions, presenting"
+      },
+      "certificate": "SYNCX completion certificate (75% attendance and 50% in final assessment)",
+      "fee_monthly": 3500,
+      "fee_admission": 1000,
+      "fee_registration": 500,
+      "fee_materials": 1000,
+      "fee_exam": 1000,
+      "fee_lab": 1500,
+      "fee_deposit": 0,
+      "total_estimated_cost": 12000,
+      "due_at_joining": 7500,
+      "facets": {},
+      "aliases": [
+        "ms office",
+        "microsoft office",
+        "excel",
+        "powerpoint"
+      ],
+      "batches": [
+        {
+          "name": "SC-M",
+          "days": "Tue, Thu, Sat",
+          "start_time": "10:00",
+          "end_time": "11:30"
+        },
+        {
+          "name": "SC-E",
+          "days": "Tue, Thu, Sat",
+          "start_time": "19:00",
+          "end_time": "20:30"
+        },
+        {
+          "name": "SC-W",
+          "days": "Sat, Sun",
+          "start_time": "14:00",
+          "end_time": "16:15"
+        }
+      ],
+      "source_reference": "Section 3, CMP-OFF",
+      "source_page": 27
+    },
+    {
+      "code": "CMP-PY",
+      "name": "Basic Programming (Python)",
+      "group_name": "Additional Programmes",
+      "description": "Write and debug simple Python programs • Complete one working mini project",
+      "eligibility": "Grade 8 or above, basic computer use",
+      "duration": "3 months",
+      "duration_months": 3,
+      "intake_dates": [
+        "2027-01-04",
+        "2027-04-05",
+        "2027-07-05",
+        "2027-10-04"
+      ],
+      "subjects": [
+        "Basics",
+        "Control flow",
+        "Data structures",
+        "Functions and files",
+        "Project"
+      ],
+      "syllabus": {
+        "Basics": "Installation, variables, data types, input and output, operators",
+        "Control flow": "Conditions, loops",
+        "Data structures": "Strings, lists, tuples, sets, dictionaries",
+        "Functions and files": "Functions, modules, file handling, errors",
+        "Project": "Small console application such as a student record system"
+      },
+      "certificate": "SYNCX completion certificate (75% attendance and 50% in final assessment)",
+      "fee_monthly": 5000,
+      "fee_admission": 1000,
+      "fee_registration": 500,
+      "fee_materials": 2000,
+      "fee_exam": 1000,
+      "fee_lab": 1500,
+      "fee_deposit": 0,
+      "total_estimated_cost": 21000,
+      "due_at_joining": 10000,
+      "facets": {},
+      "aliases": [
+        "python",
+        "basic programming",
+        "programming course"
+      ],
+      "batches": [
+        {
+          "name": "SC-M",
+          "days": "Mon, Wed, Fri",
+          "start_time": "10:00",
+          "end_time": "11:30"
+        },
+        {
+          "name": "SC-E",
+          "days": "Mon, Wed, Fri",
+          "start_time": "19:00",
+          "end_time": "20:30"
+        },
+        {
+          "name": "SC-W",
+          "days": "Sat, Sun",
+          "start_time": "14:00",
+          "end_time": "16:15"
+        }
+      ],
+      "source_reference": "Section 3, CMP-PY",
+      "source_page": 28
+    },
+    {
+      "code": "CMP-WEB",
+      "name": "Web Development Fundamentals",
+      "group_name": "Additional Programmes",
+      "description": "Build and publish a responsive website • Add simple interactivity with JavaScript",
+      "eligibility": "Grade 9 or above, basic computer use",
+      "duration": "4 months",
+      "duration_months": 4,
+      "intake_dates": [
+        "2027-01-04",
+        "2027-04-05",
+        "2027-07-05",
+        "2027-10-04"
+      ],
+      "subjects": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Publishing",
+        "Project"
+      ],
+      "syllabus": {
+        "HTML": "Structure, forms, tables, semantic tags",
+        "CSS": "Box model, flexbox, grid, responsive design",
+        "JavaScript": "Variables, functions, DOM, events",
+        "Publishing": "Git basics, hosting a static website",
+        "Project": "Responsive multi-page website"
+      },
+      "certificate": "SYNCX completion certificate (75% attendance and 50% in final assessment)",
+      "fee_monthly": 5500,
+      "fee_admission": 1000,
+      "fee_registration": 500,
+      "fee_materials": 2000,
+      "fee_exam": 1000,
+      "fee_lab": 1500,
+      "fee_deposit": 0,
+      "total_estimated_cost": 28000,
+      "due_at_joining": 10500,
+      "facets": {},
+      "aliases": [
+        "web development",
+        "web design",
+        "website course",
+        "javascript",
+        "html"
+      ],
+      "batches": [
+        {
+          "name": "SC-M",
+          "days": "Tue, Thu, Sat",
+          "start_time": "10:00",
+          "end_time": "11:30"
+        },
+        {
+          "name": "SC-E",
+          "days": "Tue, Thu, Sat",
+          "start_time": "19:00",
+          "end_time": "20:30"
+        },
+        {
+          "name": "SC-W",
+          "days": "Sat, Sun",
+          "start_time": "14:00",
+          "end_time": "16:15"
+        }
+      ],
+      "source_reference": "Section 3, CMP-WEB",
+      "source_page": 29
+    },
+    {
+      "code": "FND-MTH",
+      "name": "Mathematics Foundation Course",
+      "group_name": "Additional Programmes",
+      "description": "Close gaps in core mathematics • Prepare for Grade 9 and above",
+      "eligibility": "Grade 7 or above",
+      "duration": "3 months",
+      "duration_months": 3,
+      "intake_dates": [
+        "2027-01-04",
+        "2027-04-05",
+        "2027-07-05",
+        "2027-10-04"
+      ],
+      "subjects": [
+        "Arithmetic",
+        "Algebra",
+        "Geometry",
+        "Trigonometry and data"
+      ],
+      "syllabus": {
+        "Arithmetic": "Fractions, ratio, percentages",
+        "Algebra": "Expressions, equations, factorisation",
+        "Geometry": "Angles, triangles, circles, mensuration",
+        "Trigonometry and data": "Basic ratios, graphs, averages"
+      },
+      "certificate": "SYNCX completion certificate (75% attendance and 50% in final assessment)",
+      "fee_monthly": 4000,
+      "fee_admission": 1000,
+      "fee_registration": 500,
+      "fee_materials": 1500,
+      "fee_exam": 1000,
+      "fee_lab": 0,
+      "fee_deposit": 0,
+      "total_estimated_cost": 16000,
+      "due_at_joining": 7000,
+      "facets": {},
+      "aliases": [
+        "mathematics foundation",
+        "math foundation",
+        "maths foundation"
+      ],
+      "batches": [
+        {
+          "name": "SC-M",
+          "days": "Mon, Wed, Fri",
+          "start_time": "10:00",
+          "end_time": "11:30"
+        },
+        {
+          "name": "SC-E",
+          "days": "Mon, Wed, Fri",
+          "start_time": "19:00",
+          "end_time": "20:30"
+        },
+        {
+          "name": "SC-W",
+          "days": "Sat, Sun",
+          "start_time": "14:00",
+          "end_time": "16:15"
+        }
+      ],
+      "source_reference": "Section 3, FND-MTH",
+      "source_page": 30
+    },
+    {
+      "code": "CRS-PHY",
+      "name": "Physics Crash Course",
+      "group_name": "Additional Programmes",
+      "description": "Revise the syllabus of the enrolled class level • Practise past-paper style questions and numericals • Note: a student studies only the topics of their own class level",
+      "eligibility": "Grade 9–12 student of science; batch is formed by class level",
+      "duration": "2 months",
+      "duration_months": 2,
+      "intake_dates": [
+        "2027-02-01",
+        "2028-01-31"
+      ],
+      "subjects": [
+        "Physics Grade 9",
+        "Physics Grade 10",
+        "Physics Grade 11",
+        "Physics Grade 12"
+      ],
+      "syllabus": {
+        "Physics Grade 9": "Physical quantities, kinematics, dynamics, turning effect of forces, gravitation, work and energy, properties of matter, heat",
+        "Physics Grade 10": "Oscillations and waves, sound, optics, electrostatics, current electricity, electromagnetism, electronics, nuclear physics",
+        "Physics Grade 11": "Measurements, vectors, motion, work and energy, circular motion, fluid dynamics, oscillations, waves, optics, thermodynamics",
+        "Physics Grade 12": "Electrostatics, current electricity, electromagnetism, electromagnetic induction, alternating current, solids, electronics, modern and nuclear physics"
+      },
+      "certificate": "SYNCX participation certificate (75% attendance)",
+      "fee_monthly": 6000,
+      "fee_admission": 1000,
+      "fee_registration": 500,
+      "fee_materials": 2500,
+      "fee_exam": 1000,
+      "fee_lab": 1000,
+      "fee_deposit": 0,
+      "total_estimated_cost": 18000,
+      "due_at_joining": 11000,
+      "facets": {},
+      "aliases": [
+        "physics crash",
+        "physics crash course"
+      ],
+      "batches": [
+        {
+          "name": "CR-A",
+          "days": "Mon-Thu",
+          "start_time": "16:00",
+          "end_time": "18:00"
+        },
+        {
+          "name": "CR-W",
+          "days": "Sat, Sun",
+          "start_time": "10:00",
+          "end_time": "14:00"
+        }
+      ],
+      "source_reference": "Section 3, CRS-PHY",
+      "source_page": 31
+    },
+    {
+      "code": "CRS-CHM",
+      "name": "Chemistry Crash Course",
+      "group_name": "Additional Programmes",
+      "description": "Revise the syllabus of the enrolled class level • Practise past-paper style questions and numericals • Note: a student studies only the topics of their own class level",
+      "eligibility": "Grade 9–12 student of science; batch is formed by class level",
+      "duration": "2 months",
+      "duration_months": 2,
+      "intake_dates": [
+        "2027-02-01",
+        "2028-01-31"
+      ],
+      "subjects": [
+        "Chemistry Grade 9",
+        "Chemistry Grade 10",
+        "Chemistry Grade 11",
+        "Chemistry Grade 12"
+      ],
+      "syllabus": {
+        "Chemistry Grade 9": "Fundamentals of chemistry, atomic structure, periodic table, chemical bonding, states of matter, solutions, electrochemistry",
+        "Chemistry Grade 10": "Chemical equilibrium, acids, bases and salts, organic chemistry, hydrocarbons, biochemistry, environmental chemistry",
+        "Chemistry Grade 11": "Stoichiometry, atomic structure, bonding, gases, liquids and solids, chemical equilibrium, kinetics, thermochemistry, electrochemistry",
+        "Chemistry Grade 12": "Periodic trends, s, p and d-block elements, organic nomenclature, hydrocarbons, alkyl halides, alcohols, aldehydes, acids, macromolecules"
+      },
+      "certificate": "SYNCX participation certificate (75% attendance)",
+      "fee_monthly": 6000,
+      "fee_admission": 1000,
+      "fee_registration": 500,
+      "fee_materials": 2500,
+      "fee_exam": 1000,
+      "fee_lab": 1000,
+      "fee_deposit": 0,
+      "total_estimated_cost": 18000,
+      "due_at_joining": 11000,
+      "facets": {},
+      "aliases": [
+        "chemistry crash",
+        "chemistry crash course"
+      ],
+      "batches": [
+        {
+          "name": "CR-A",
+          "days": "Mon-Thu",
+          "start_time": "16:00",
+          "end_time": "18:00"
+        },
+        {
+          "name": "CR-W",
+          "days": "Sat, Sun",
+          "start_time": "10:00",
+          "end_time": "14:00"
+        }
+      ],
+      "source_reference": "Section 3, CRS-CHM",
+      "source_page": 32
+    }
+  ],
+  "faqs": [
+    {
+      "external_key": "faq-1",
+      "question": "Where is SYNCX Coaching Centre located?",
+      "answer": "In Gulshan-e-Iqbal, Karachi. The demo address is in Section 15.",
+      "category": "location",
+      "keywords": [
+        "location",
+        "address"
+      ],
+      "alternatives": [
+        "coaching kahan hai",
+        "aap ka address kya hai",
+        "where are you",
+        "کوچنگ کہاں ہے"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 1",
+      "source_page": 47
+    },
+    {
+      "external_key": "faq-2",
+      "question": "When was SYNCX established?",
+      "answer": "In 2018.",
+      "category": "about",
+      "keywords": [
+        "established"
+      ],
+      "alternatives": [
+        "how old is the institute",
+        "coaching kab se hai"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 2",
+      "source_page": 47
+    },
+    {
+      "external_key": "faq-3",
+      "question": "Is SYNCX a school or college?",
+      "answer": "No. It is a private coaching and academic development centre.",
+      "category": "about",
+      "keywords": [
+        "school",
+        "college"
+      ],
+      "alternatives": [
+        "are you a school"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 3",
+      "source_page": 47
+    },
+    {
+      "external_key": "faq-4",
+      "question": "What courses do you offer?",
+      "answer": "School classes 6–10, intermediate Pre-Medical, Pre-Engineering, Computer Science and Commerce, MDCAT/ECAT foundation, English, computer, programming, mathematics and crash courses.",
+      "category": "courses",
+      "keywords": [],
+      "alternatives": [
+        "which courses are available",
+        "konse courses hain"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 4",
+      "source_page": 47
+    },
+    {
+      "external_key": "faq-5",
+      "question": "Which boards do you prepare for?",
+      "answer": "BSEK for matric and BIEK for intermediate.",
+      "category": "about",
+      "keywords": [
+        "board",
+        "bsek",
+        "biek"
+      ],
+      "alternatives": [
+        "which board",
+        "karachi board preparation"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 5",
+      "source_page": 47
+    },
+    {
+      "external_key": "faq-6",
+      "question": "Do you prepare for Cambridge O or A Levels?",
+      "answer": "No Cambridge programme is listed. Contact the admission office with further questions.",
+      "category": "about",
+      "keywords": [
+        "cambridge"
+      ],
+      "alternatives": [
+        "cambridge",
+        "o level classes",
+        "a level classes"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 6",
+      "source_page": 47
+    },
+    {
+      "external_key": "faq-7",
+      "question": "What is the medium of instruction?",
+      "answer": "English and Urdu.",
+      "category": "about",
+      "keywords": [
+        "medium"
+      ],
+      "alternatives": [
+        "language of teaching",
+        "urdu medium or english medium"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 7",
+      "source_page": 47
+    },
+    {
+      "external_key": "faq-8",
+      "question": "What is the fee for Class 6?",
+      "answer": "SCH-06 (Grade 6): PKR 3,500 monthly for 11 months; admission PKR 3,000; registration PKR 1,000; materials PKR 4,000; exam PKR 2,500; lab PKR 0; refundable deposit PKR 3,000; total excluding deposit PKR 49,000.",
+      "category": "course_fee",
+      "keywords": [],
+      "alternatives": [],
+      "course_code": "SCH-06",
+      "source_reference": "Section 14, FAQ 8",
+      "source_page": 47
+    },
+    {
+      "external_key": "faq-9",
+      "question": "What is the fee for Class 7?",
+      "answer": "SCH-07 (Grade 7): PKR 3,800 monthly for 11 months; admission PKR 3,000; registration PKR 1,000; materials PKR 4,000; exam PKR 2,500; lab PKR 0; refundable deposit PKR 3,000; total excluding deposit PKR 52,300.",
+      "category": "course_fee",
+      "keywords": [],
+      "alternatives": [],
+      "course_code": "SCH-07",
+      "source_reference": "Section 14, FAQ 9",
+      "source_page": 47
+    },
+    {
+      "external_key": "faq-10",
+      "question": "What is the fee for Class 8?",
+      "answer": "SCH-08 (Grade 8): PKR 4,000 monthly for 11 months; admission PKR 3,000; registration PKR 1,000; materials PKR 4,500; exam PKR 2,500; lab PKR 0; refundable deposit PKR 3,000; total excluding deposit PKR 55,000.",
+      "category": "course_fee",
+      "keywords": [],
+      "alternatives": [],
+      "course_code": "SCH-08",
+      "source_reference": "Section 14, FAQ 10",
+      "source_page": 47
+    },
+    {
+      "external_key": "faq-11",
+      "question": "What is the monthly fee for Class 9?",
+      "answer": "Science: PKR 5,000. General: PKR 4,500. One-time charges are extra.",
+      "category": "course_fee",
+      "keywords": [],
+      "alternatives": [],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 11",
+      "source_page": 47
+    },
+    {
+      "external_key": "faq-12",
+      "question": "What is the monthly fee for Class 10?",
+      "answer": "Science: PKR 5,500. General: PKR 5,000. One-time charges are extra.",
+      "category": "course_fee",
+      "keywords": [],
+      "alternatives": [],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 12",
+      "source_page": 47
+    },
+    {
+      "external_key": "faq-13",
+      "question": "Do you offer separate Science and General groups?",
+      "answer": "Yes, for Grades 9 and 10, each with its own code and fee.",
+      "category": "general",
+      "keywords": [],
+      "alternatives": [],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 13",
+      "source_page": 47
+    },
+    {
+      "external_key": "faq-14",
+      "question": "What is the fee for First Year Pre-Medical?",
+      "answer": "INT-11PM (First Year Pre-Medical): PKR 6,500 monthly for 10 months; admission PKR 5,000; registration PKR 1,500; materials PKR 6,000; exam PKR 4,000; lab PKR 3,000; refundable deposit PKR 5,000; total excluding deposit PKR 84,500.",
+      "category": "course_fee",
+      "keywords": [],
+      "alternatives": [],
+      "course_code": "INT-11PM",
+      "source_reference": "Section 14, FAQ 14",
+      "source_page": 47
+    },
+    {
+      "external_key": "faq-15",
+      "question": "What is the fee for First Year Pre-Engineering?",
+      "answer": "INT-11PE (First Year Pre-Engineering): PKR 6,500 monthly for 10 months; admission PKR 5,000; registration PKR 1,500; materials PKR 6,000; exam PKR 4,000; lab PKR 3,000; refundable deposit PKR 5,000; total excluding deposit PKR 84,500.",
+      "category": "course_fee",
+      "keywords": [],
+      "alternatives": [],
+      "course_code": "INT-11PE",
+      "source_reference": "Section 14, FAQ 15",
+      "source_page": 47
+    },
+    {
+      "external_key": "faq-16",
+      "question": "What is the fee for First Year Computer Science?",
+      "answer": "INT-11CS (First Year Computer Science): PKR 6,000 monthly for 10 months; admission PKR 5,000; registration PKR 1,500; materials PKR 6,000; exam PKR 4,000; lab PKR 3,000; refundable deposit PKR 5,000; total excluding deposit PKR 79,500.",
+      "category": "course_fee",
+      "keywords": [],
+      "alternatives": [],
+      "course_code": "INT-11CS",
+      "source_reference": "Section 14, FAQ 16",
+      "source_page": 47
+    },
+    {
+      "external_key": "faq-17",
+      "question": "What is the fee for Second Year Pre-Medical?",
+      "answer": "INT-12PM (Second Year Pre-Medical): PKR 7,000 monthly for 10 months; admission PKR 5,000; registration PKR 1,500; materials PKR 6,000; exam PKR 4,000; lab PKR 3,000; refundable deposit PKR 5,000; total excluding deposit PKR 89,500.",
+      "category": "course_fee",
+      "keywords": [],
+      "alternatives": [],
+      "course_code": "INT-12PM",
+      "source_reference": "Section 14, FAQ 17",
+      "source_page": 47
+    },
+    {
+      "external_key": "faq-18",
+      "question": "What is the fee for Second Year Pre-Engineering?",
+      "answer": "INT-12PE (Second Year Pre-Engineering): PKR 7,000 monthly for 10 months; admission PKR 5,000; registration PKR 1,500; materials PKR 6,000; exam PKR 4,000; lab PKR 3,000; refundable deposit PKR 5,000; total excluding deposit PKR 89,500.",
+      "category": "course_fee",
+      "keywords": [],
+      "alternatives": [],
+      "course_code": "INT-12PE",
+      "source_reference": "Section 14, FAQ 18",
+      "source_page": 48
+    },
+    {
+      "external_key": "faq-19",
+      "question": "What is the fee for Second Year Computer Science?",
+      "answer": "INT-12CS (Second Year Computer Science): PKR 6,500 monthly for 10 months; admission PKR 5,000; registration PKR 1,500; materials PKR 6,000; exam PKR 4,000; lab PKR 3,000; refundable deposit PKR 5,000; total excluding deposit PKR 84,500.",
+      "category": "course_fee",
+      "keywords": [],
+      "alternatives": [],
+      "course_code": "INT-12CS",
+      "source_reference": "Section 14, FAQ 19",
+      "source_page": 48
+    },
+    {
+      "external_key": "faq-20",
+      "question": "What is the fee for First Year Commerce?",
+      "answer": "COM-11 (First Year Commerce): PKR 5,000 monthly for 10 months; admission PKR 5,000; registration PKR 1,500; materials PKR 5,000; exam PKR 4,000; lab PKR 0; refundable deposit PKR 5,000; total excluding deposit PKR 65,500.",
+      "category": "course_fee",
+      "keywords": [],
+      "alternatives": [],
+      "course_code": "COM-11",
+      "source_reference": "Section 14, FAQ 20",
+      "source_page": 48
+    },
+    {
+      "external_key": "faq-21",
+      "question": "What is the fee for Second Year Commerce?",
+      "answer": "COM-12 (Second Year Commerce): PKR 5,500 monthly for 10 months; admission PKR 5,000; registration PKR 1,500; materials PKR 5,000; exam PKR 4,000; lab PKR 0; refundable deposit PKR 5,000; total excluding deposit PKR 70,500.",
+      "category": "course_fee",
+      "keywords": [],
+      "alternatives": [],
+      "course_code": "COM-12",
+      "source_reference": "Section 14, FAQ 21",
+      "source_page": 48
+    },
+    {
+      "external_key": "faq-22",
+      "question": "What is the fee for MDCAT Foundation Preparation?",
+      "answer": "TST-MD (MDCAT Foundation Preparation): PKR 9,000 monthly for 3 months; admission PKR 2,000; registration PKR 1,000; materials PKR 6,000; exam PKR 3,000; lab PKR 0; refundable deposit PKR 0; total excluding deposit PKR 39,000.",
+      "category": "course_fee",
+      "keywords": [],
+      "alternatives": [],
+      "course_code": "TST-MD",
+      "source_reference": "Section 14, FAQ 22",
+      "source_page": 48
+    },
+    {
+      "external_key": "faq-23",
+      "question": "What is the fee for ECAT Foundation Preparation?",
+      "answer": "TST-EC (ECAT Foundation Preparation): PKR 8,500 monthly for 3 months; admission PKR 2,000; registration PKR 1,000; materials PKR 6,000; exam PKR 3,000; lab PKR 0; refundable deposit PKR 0; total excluding deposit PKR 37,500.",
+      "category": "course_fee",
+      "keywords": [],
+      "alternatives": [],
+      "course_code": "TST-EC",
+      "source_reference": "Section 14, FAQ 23",
+      "source_page": 48
+    },
+    {
+      "external_key": "faq-24",
+      "question": "What is the fee for Spoken English?",
+      "answer": "LNG-SPK (Spoken English): PKR 4,000 monthly for 3 months; admission PKR 1,000; registration PKR 500; materials PKR 1,500; exam PKR 1,000; lab PKR 0; refundable deposit PKR 0; total excluding deposit PKR 16,000.",
+      "category": "course_fee",
+      "keywords": [],
+      "alternatives": [],
+      "course_code": "LNG-SPK",
+      "source_reference": "Section 14, FAQ 24",
+      "source_page": 48
+    },
+    {
+      "external_key": "faq-25",
+      "question": "What is the fee for Basic Programming (Python)?",
+      "answer": "CMP-PY (Basic Programming (Python)): PKR 5,000 monthly for 3 months; admission PKR 1,000; registration PKR 500; materials PKR 2,000; exam PKR 1,000; lab PKR 1,500; refundable deposit PKR 0; total excluding deposit PKR 21,000.",
+      "category": "course_fee",
+      "keywords": [],
+      "alternatives": [],
+      "course_code": "CMP-PY",
+      "source_reference": "Section 14, FAQ 25",
+      "source_page": 48
+    },
+    {
+      "external_key": "faq-26",
+      "question": "What is the fee for Web Development Fundamentals?",
+      "answer": "CMP-WEB (Web Development Fundamentals): PKR 5,500 monthly for 4 months; admission PKR 1,000; registration PKR 500; materials PKR 2,000; exam PKR 1,000; lab PKR 1,500; refundable deposit PKR 0; total excluding deposit PKR 28,000.",
+      "category": "course_fee",
+      "keywords": [],
+      "alternatives": [],
+      "course_code": "CMP-WEB",
+      "source_reference": "Section 14, FAQ 26",
+      "source_page": 48
+    },
+    {
+      "external_key": "faq-27",
+      "question": "Is there an admission fee?",
+      "answer": "Yes: PKR 3,000 school; PKR 5,000 intermediate and Commerce; PKR 2,000 entry tests; PKR 1,000 short and crash courses.",
+      "category": "fees",
+      "keywords": [],
+      "alternatives": [
+        "admission fee kitni hai",
+        "how much is admission fee"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 27",
+      "source_page": 48
+    },
+    {
+      "external_key": "faq-28",
+      "question": "Are there any scholarships?",
+      "answer": "Yes. Merit: 50% (90%+), 25% (80–89.99%), 10% (70–79.99%) on tuition, plus need-based help up to 50%, for annual programmes.",
+      "category": "discounts",
+      "keywords": [
+        "scholarship"
+      ],
+      "alternatives": [
+        "scholarship milti hai",
+        "merit scholarship",
+        "can poor students get help",
+        "need based assistance",
+        "fee concession"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 28",
+      "source_page": 48
+    },
+    {
+      "external_key": "faq-29",
+      "question": "Is there a sibling discount?",
+      "answer": "10% for the second child and 15% for the third and later, on tuition in annual programmes.",
+      "category": "discounts",
+      "keywords": [
+        "sibling"
+      ],
+      "alternatives": [
+        "brother sister discount",
+        "behan bhai discount",
+        "second child discount"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 29",
+      "source_page": 48
+    },
+    {
+      "external_key": "faq-30",
+      "question": "Can discounts be combined?",
+      "answer": "Only the highest of sibling, merit or need-based applies; early admission and 5% full payment may be added.",
+      "category": "discounts",
+      "keywords": [
+        "combine"
+      ],
+      "alternatives": [
+        "can two discounts be used together"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 30",
+      "source_page": 48
+    },
+    {
+      "external_key": "faq-31",
+      "question": "Do you offer trial classes?",
+      "answer": "Up to 2 free trial days, subject to seats.",
+      "category": "admission",
+      "keywords": [
+        "trial",
+        "demo"
+      ],
+      "alternatives": [
+        "free demo class",
+        "trial class le sakte hain",
+        "demo lecture"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 31",
+      "source_page": 48
+    },
+    {
+      "external_key": "faq-32",
+      "question": "What are your class timings?",
+      "answer": "School 09:00–11:30 or 15:00–17:30; intermediate 08:00–11:00, 14:00–17:00 or 17:30–20:30. See Section 5 for others.",
+      "category": "general",
+      "keywords": [],
+      "alternatives": [],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 32",
+      "source_page": 48
+    },
+    {
+      "external_key": "faq-33",
+      "question": "Are female students allowed?",
+      "answer": "Yes. Female students are welcome and have separate seating.",
+      "category": "students",
+      "keywords": [
+        "female",
+        "girls"
+      ],
+      "alternatives": [
+        "girls allowed",
+        "larkiyan parh sakti hain",
+        "is it co education"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 33",
+      "source_page": 48
+    },
+    {
+      "external_key": "faq-34",
+      "question": "Do you have separate batches for girls and boys?",
+      "answer": "Separate seating is provided. A separate female-only batch is not guaranteed; ask the admission office.",
+      "category": "students",
+      "keywords": [
+        "girls",
+        "boys",
+        "separate"
+      ],
+      "alternatives": [
+        "separate girls batch",
+        "boys and girls separate"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 34",
+      "source_page": 48
+    },
+    {
+      "external_key": "faq-35",
+      "question": "Do you offer weekend batches?",
+      "answer": "Yes for entry test, short and crash courses. School and intermediate programmes run on weekdays with alternate Saturday labs where applicable.",
+      "category": "general",
+      "keywords": [],
+      "alternatives": [],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 35",
+      "source_page": 48
+    },
+    {
+      "external_key": "faq-36",
+      "question": "Do you offer online classes?",
+      "answer": "No fully online programme is offered. Enrolled students get recordings of revision material and live doubt sessions.",
+      "category": "classes",
+      "keywords": [
+        "online"
+      ],
+      "alternatives": [
+        "online classes hoti hain",
+        "can i study from home"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 36",
+      "source_page": 49
+    },
+    {
+      "external_key": "faq-37",
+      "question": "Is attendance compulsory?",
+      "answer": "Yes, with a 75% minimum.",
+      "category": "rules",
+      "keywords": [
+        "attendance"
+      ],
+      "alternatives": [
+        "minimum attendance",
+        "attendance kitni zaroori hai"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 37",
+      "source_page": 49
+    },
+    {
+      "external_key": "faq-38",
+      "question": "What happens if a student misses a class?",
+      "answer": "Use notes, recordings where available and doubt sessions. No fee is reduced.",
+      "category": "rules",
+      "keywords": [
+        "missed",
+        "absent"
+      ],
+      "alternatives": [
+        "i missed a class",
+        "absent ho jaye to"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 38",
+      "source_page": 49
+    },
+    {
+      "external_key": "faq-39",
+      "question": "Are notes provided?",
+      "answer": "Yes. SYNCX notes and worksheets are covered by the study materials fee.",
+      "category": "study",
+      "keywords": [
+        "notes"
+      ],
+      "alternatives": [
+        "do you give notes",
+        "notes milte hain"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 39",
+      "source_page": 49
+    },
+    {
+      "external_key": "faq-40",
+      "question": "Are board textbooks included?",
+      "answer": "No.",
+      "category": "study",
+      "keywords": [
+        "textbooks",
+        "books"
+      ],
+      "alternatives": [
+        "are books included",
+        "kitabein milti hain"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 40",
+      "source_page": 49
+    },
+    {
+      "external_key": "faq-41",
+      "question": "Do you conduct weekly tests?",
+      "answer": "Yes in annual programmes; entry test courses have weekly mocks.",
+      "category": "exams",
+      "keywords": [
+        "test"
+      ],
+      "alternatives": [
+        "test kab hote hain",
+        "weekly test"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 41",
+      "source_page": 49
+    },
+    {
+      "external_key": "faq-42",
+      "question": "Can parents meet teachers?",
+      "answer": "Yes, every two months or by appointment.",
+      "category": "parents",
+      "keywords": [
+        "parents",
+        "meeting"
+      ],
+      "alternatives": [
+        "parent teacher meeting",
+        "can i meet the teacher",
+        "ptm"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 42",
+      "source_page": 49
+    },
+    {
+      "external_key": "faq-43",
+      "question": "How big are classes?",
+      "answer": "Up to 30 students.",
+      "category": "classes",
+      "keywords": [
+        "size"
+      ],
+      "alternatives": [
+        "class size",
+        "students per class",
+        "ek class mein kitne bache"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 43",
+      "source_page": 49
+    },
+    {
+      "external_key": "faq-44",
+      "question": "Do you offer MDCAT preparation?",
+      "answer": "Yes, TST-MD: 3 months, PKR 9,000 per month.",
+      "category": "course_fee",
+      "keywords": [],
+      "alternatives": [],
+      "course_code": "TST-MD",
+      "source_reference": "Section 14, FAQ 44",
+      "source_page": 49
+    },
+    {
+      "external_key": "faq-45",
+      "question": "Do you offer ECAT preparation?",
+      "answer": "Yes, TST-EC: 3 months, PKR 8,500 per month.",
+      "category": "course_fee",
+      "keywords": [],
+      "alternatives": [],
+      "course_code": "TST-EC",
+      "source_reference": "Section 14, FAQ 45",
+      "source_page": 49
+    },
+    {
+      "external_key": "faq-46",
+      "question": "Do you offer Python courses?",
+      "answer": "Yes, CMP-PY: 3 months, Grade 8 or above, PKR 5,000 per month.",
+      "category": "course_fee",
+      "keywords": [],
+      "alternatives": [],
+      "course_code": "CMP-PY",
+      "source_reference": "Section 14, FAQ 46",
+      "source_page": 49
+    },
+    {
+      "external_key": "faq-47",
+      "question": "What documents are required?",
+      "answer": "Form, 2 photographs, B-Form/CNIC copies, parent CNIC for minors and the latest result.",
+      "category": "admission",
+      "keywords": [
+        "documents"
+      ],
+      "alternatives": [
+        "documents for admission",
+        "admission ke liye kya documents chahiye",
+        "kaghzat"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 47",
+      "source_page": 49
+    },
+    {
+      "external_key": "faq-48",
+      "question": "How can I apply for admission?",
+      "answer": "Contact or visit reception, select a course, submit the form and documents, take any placement test and pay.",
+      "category": "admission",
+      "keywords": [
+        "apply"
+      ],
+      "alternatives": [
+        "admission process",
+        "admission kaise hota hai",
+        "how to enroll",
+        "registration process",
+        "داخلہ کیسے ہوگا"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 48",
+      "source_page": 49
+    },
+    {
+      "external_key": "faq-49",
+      "question": "Is there a placement test?",
+      "answer": "A free test for Grades 6–10, intermediate programmes and Mathematics Foundation.",
+      "category": "admission",
+      "keywords": [
+        "placement"
+      ],
+      "alternatives": [
+        "placement test",
+        "test before joining",
+        "admission test hota hai"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 49",
+      "source_page": 49
+    },
+    {
+      "external_key": "faq-50",
+      "question": "Do you guarantee admission?",
+      "answer": "No. It depends on eligibility, documents, seats and payment.",
+      "category": "admission",
+      "keywords": [
+        "guarantee"
+      ],
+      "alternatives": [
+        "is admission guaranteed"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 50",
+      "source_page": 49
+    },
+    {
+      "external_key": "faq-51",
+      "question": "Do you guarantee marks or university admission?",
+      "answer": "No. Results depend on many factors.",
+      "category": "about",
+      "keywords": [
+        "guarantee",
+        "marks"
+      ],
+      "alternatives": [
+        "guarantee of a grade",
+        "guarantee marks"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 51",
+      "source_page": 49
+    },
+    {
+      "external_key": "faq-52",
+      "question": "Do you provide certificates?",
+      "answer": "Completion or participation certificates as stated for each course. These are not board certificates.",
+      "category": "certificates",
+      "keywords": [
+        "certificate"
+      ],
+      "alternatives": [
+        "certificate milta hai"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 52",
+      "source_page": 49
+    },
+    {
+      "external_key": "faq-53",
+      "question": "What are your payment methods?",
+      "answer": "Cash, bank transfer and online payment to officially confirmed accounts.",
+      "category": "payments",
+      "keywords": [
+        "payment"
+      ],
+      "alternatives": [
+        "how to pay fees",
+        "fee kaise jama karein",
+        "easypaisa bank transfer"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 53",
+      "source_page": 49
+    },
+    {
+      "external_key": "faq-54",
+      "question": "When are monthly fees due?",
+      "answer": "By the 10th of each month.",
+      "category": "payments",
+      "keywords": [
+        "due"
+      ],
+      "alternatives": [
+        "fee due date",
+        "fee kab jama karni hai",
+        "last date to pay fee",
+        "when do i pay every month"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 54",
+      "source_page": 49
+    },
+    {
+      "external_key": "faq-55",
+      "question": "What is the late fee?",
+      "answer": "PKR 300 from the 11th; PKR 600 in total after the 20th.",
+      "category": "payments",
+      "keywords": [
+        "late"
+      ],
+      "alternatives": [
+        "late fine",
+        "fee late ho jaye to"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 55",
+      "source_page": 49
+    },
+    {
+      "external_key": "faq-56",
+      "question": "Is there a refund policy?",
+      "answer": "Yes. Refunds depend on timing and fee type; approved refunds take 14 working days.",
+      "category": "payments",
+      "keywords": [
+        "refund",
+        "withdraw"
+      ],
+      "alternatives": [
+        "can i get my fee back",
+        "fee wapas milegi"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 56",
+      "source_page": 49
+    },
+    {
+      "external_key": "faq-57",
+      "question": "Is the security deposit refundable?",
+      "answer": "Yes, after clearance, less dues or damage.",
+      "category": "payments",
+      "keywords": [
+        "deposit"
+      ],
+      "alternatives": [
+        "deposit wapas milta hai"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 57",
+      "source_page": 49
+    },
+    {
+      "external_key": "faq-58",
+      "question": "Is the registration fee refundable?",
+      "answer": "No, unless SYNCX cancels the course.",
+      "category": "payments",
+      "keywords": [
+        "registration",
+        "refundable"
+      ],
+      "alternatives": [
+        "registration fee wapas"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 58",
+      "source_page": 49
+    },
+    {
+      "external_key": "faq-59",
+      "question": "Is there an early admission discount?",
+      "answer": "50% off the admission fee for annual programmes: school by 15 March 2027, intermediate and Commerce by 30 June 2027.",
+      "category": "discounts",
+      "keywords": [
+        "early"
+      ],
+      "alternatives": [
+        "early bird discount",
+        "jaldi admission discount"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 59",
+      "source_page": 50
+    },
+    {
+      "external_key": "faq-60",
+      "question": "When does the next batch start?",
+      "answer": "Short courses 4 January 2027; crash courses 1 February 2027; school 1 April 2027; entry tests 5 July 2027; intermediate and Commerce 2 August 2027.",
+      "category": "schedule",
+      "keywords": [],
+      "alternatives": [
+        "next batch kab shuru hoga",
+        "new batch date"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 60",
+      "source_page": 50
+    },
+    {
+      "external_key": "faq-61",
+      "question": "Is transport available?",
+      "answer": "No transport service is listed. Contact the admission office.",
+      "category": "facilities",
+      "keywords": [
+        "transport"
+      ],
+      "alternatives": [
+        "pick and drop",
+        "van service",
+        "bus service"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 61",
+      "source_page": 50
+    },
+    {
+      "external_key": "faq-62",
+      "question": "Is there a hostel?",
+      "answer": "No hostel is listed. Contact the admission office.",
+      "category": "facilities",
+      "keywords": [
+        "hostel"
+      ],
+      "alternatives": [
+        "accommodation",
+        "rehne ki jagah"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 62",
+      "source_page": 50
+    },
+    {
+      "external_key": "faq-63",
+      "question": "Are there science laboratories?",
+      "answer": "Yes, for science groups and crash courses.",
+      "category": "facilities",
+      "keywords": [
+        "laboratory",
+        "lab"
+      ],
+      "alternatives": [
+        "science lab",
+        "physics lab"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 63",
+      "source_page": 50
+    },
+    {
+      "external_key": "faq-64",
+      "question": "Is there a library?",
+      "answer": "Yes, for all enrolled students.",
+      "category": "facilities",
+      "keywords": [
+        "library"
+      ],
+      "alternatives": [
+        "library hai"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 64",
+      "source_page": 50
+    },
+    {
+      "external_key": "faq-65",
+      "question": "Are mobile phones allowed?",
+      "answer": "They may be carried but must stay silent and in the bag during class.",
+      "category": "rules",
+      "keywords": [
+        "mobile",
+        "phone"
+      ],
+      "alternatives": [
+        "can i bring my phone",
+        "mobile la sakte hain"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 65",
+      "source_page": 50
+    },
+    {
+      "external_key": "faq-66",
+      "question": "What are office timings?",
+      "answer": "Monday–Saturday 08:00–21:00; admissions 10:00–18:00. Sunday office closed; weekend classes are supervised by duty staff.",
+      "category": "contact",
+      "keywords": [
+        "office"
+      ],
+      "alternatives": [
+        "office hours",
+        "office kab khulta hai",
+        "reception timings"
+      ],
+      "course_code": null,
+      "source_reference": "Section 14, FAQ 66",
+      "source_page": 50
+    },
+    {
+      "course_code": null,
+      "external_key": "x-ramadan",
+      "question": "What are the Ramadan timings?",
+      "answer": "Temporary Ramadan timings: SCH-M 09:00-11:00; SCH-A 14:00-16:00; INT-M 08:30-11:00; INT-A 13:30-16:00; INT-E and TST-E 21:00-23:00; TST-W 10:00-13:00; SC-M 10:00-11:15; SC-E 21:00-22:15; SC-W 13:30-15:45; CR-A 14:00-16:00; CR-W 10:00-13:00. Parents must approve late-evening attendance for minors.",
+      "category": "schedule",
+      "alternatives": [
+        "ramzan timing",
+        "رمضان اوقات"
+      ],
+      "keywords": [
+        "ramadan"
+      ],
+      "source_reference": "Section 13, Ramadan timings",
+      "source_page": 46
+    },
+    {
+      "course_code": null,
+      "external_key": "x-admission-dates",
+      "question": "When are admissions open and what is the last date?",
+      "answer": "School admissions: 15 January to 31 March 2027. Intermediate and Commerce admissions: 1 June to 31 July 2027. Short and entry test courses: open until the Saturday before each intake, if seats remain.",
+      "category": "admission",
+      "alternatives": [
+        "admission last date",
+        "admission kab khulenge",
+        "admission deadline",
+        "admissions kab tak hain",
+        "when does admission start",
+        "are admissions open",
+        "admission open hain"
+      ],
+      "keywords": [
+        "deadline",
+        "last date"
+      ],
+      "source_reference": "Section 13",
+      "source_page": 46
+    },
+    {
+      "course_code": null,
+      "external_key": "x-requirements",
+      "question": "What are the admission requirements?",
+      "answer": "All programmes: admission form, photos, identity documents, latest result where applicable, an available seat and the joining fee. School: previous grade passed. Intermediate and Commerce: meet the matric or First Year condition of the course. Entry tests: relevant intermediate group, appearing or completed. Short and crash courses: the age, grade or skill condition of the course.",
+      "category": "admission",
+      "alternatives": [
+        "admission ke liye kya chahiye",
+        "admission criteria",
+        "eligibility for admission"
+      ],
+      "keywords": [
+        "requirements"
+      ],
+      "source_reference": "Section 16A, Admission requirements",
+      "source_page": 55
+    },
+    {
+      "course_code": null,
+      "external_key": "x-library-hours",
+      "question": "What are the library timings?",
+      "answer": "The library and study area is open 09:00-20:00, Monday to Saturday.",
+      "category": "facilities",
+      "alternatives": [
+        "library hours",
+        "library kab khulti hai",
+        "study area timings"
+      ],
+      "keywords": [
+        "library"
+      ],
+      "source_reference": "Section 10",
+      "source_page": 44
+    },
+    {
+      "course_code": null,
+      "external_key": "x-computer-lab",
+      "question": "Is there a computer lab?",
+      "answer": "Yes. The computer laboratory has 20 computers (one per student in computer course sessions) and is used by computer courses, Computer Science groups and school Computer periods.",
+      "category": "facilities",
+      "alternatives": [
+        "computer laboratory",
+        "computer lab hai"
+      ],
+      "keywords": [
+        "computer",
+        "lab"
+      ],
+      "source_reference": "Section 10",
+      "source_page": 44
+    },
+    {
+      "course_code": null,
+      "external_key": "x-discounts",
+      "question": "What discounts are available?",
+      "answer": "Annual programmes (school, intermediate, Commerce): sibling, merit or need-based (only the highest), plus early admission and full payment discounts. Short, crash and entry test courses qualify only for the full payment discount: 5% off tuition paid in advance, for courses of 3 months or more.",
+      "category": "discounts",
+      "alternatives": [
+        "is there any discount",
+        "discount milta hai",
+        "fee discount",
+        "fee concession"
+      ],
+      "keywords": [
+        "discount"
+      ],
+      "source_reference": "Section 4",
+      "source_page": 34
+    },
+    {
+      "course_code": null,
+      "external_key": "x-board-registration",
+      "question": "Do you register students with the board?",
+      "answer": "No. SYNCX is a coaching centre, not a school, college or examination board, and it does not register students with BSEK or BIEK. Register through your own school or college, or as a private candidate under the board's rules.",
+      "category": "about",
+      "alternatives": [
+        "is the institute registered with the board",
+        "board registration",
+        "bsek biek registration"
+      ],
+      "keywords": [],
+      "source_reference": "Section 1",
+      "source_page": 4
+    },
+    {
+      "course_code": null,
+      "external_key": "x-need-based",
+      "question": "We cannot afford the full fee. Is there any financial help?",
+      "answer": "Need-based assistance of up to 50% of tuition is available for annual programmes. It needs an application, documents and an interview. Seats are limited and approval is not guaranteed.",
+      "category": "discounts",
+      "alternatives": [
+        "financial assistance",
+        "fee maafi",
+        "need based scholarship"
+      ],
+      "keywords": [
+        "afford",
+        "assistance"
+      ],
+      "source_reference": "Section 4",
+      "source_page": 34
+    },
+    {
+      "course_code": null,
+      "external_key": "x-vacation",
+      "question": "When are the vacations?",
+      "answer": "Summer vacation (school programmes): 1-30 June 2027. Winter vacation (all): 25-31 December 2027. Dates are plans and may change through official announcements.",
+      "category": "calendar",
+      "alternatives": [
+        "summer vacation",
+        "winter vacation",
+        "chuttiyan kab hain"
+      ],
+      "keywords": [
+        "vacation"
+      ],
+      "source_reference": "Section 13",
+      "source_page": 46
+    },
+    {
+      "course_code": null,
+      "external_key": "x-doubt",
+      "question": "Are there doubt clearing sessions?",
+      "answer": "Yes: Tuesday and Thursday, 30 minutes after each batch on campus, plus two online sessions a week.",
+      "category": "support",
+      "alternatives": [
+        "extra help for weak students",
+        "doubt session"
+      ],
+      "keywords": [
+        "doubt"
+      ],
+      "source_reference": "Section 11",
+      "source_page": 44
+    },
+    {
+      "course_code": null,
+      "external_key": "x-ac",
+      "question": "Are classrooms air-conditioned?",
+      "answer": "Most batches use air-conditioned classrooms, but AC is not guaranteed in every room and may stop during power outages.",
+      "category": "facilities",
+      "alternatives": [
+        "is there ac",
+        "ac hai"
+      ],
+      "keywords": [
+        "ac",
+        "conditioned"
+      ],
+      "source_reference": "Section 10",
+      "source_page": 44
+    },
+    {
+      "course_code": null,
+      "external_key": "x-withdraw",
+      "question": "How do I withdraw from a course?",
+      "answer": "Submit a signed withdrawal form, return the ID card and library items, and clear dues. Tuition refund: 100% of first month before the first class, 50% within 7 calendar days of the first class, and no refund for the current month after that.",
+      "category": "payments",
+      "alternatives": [
+        "course chorna hai",
+        "cancel admission",
+        "leave the course"
+      ],
+      "keywords": [
+        "withdraw",
+        "cancel"
+      ],
+      "source_reference": "Section 12",
+      "source_page": 45
+    },
+    {
+      "course_code": null,
+      "external_key": "x-grading",
+      "question": "What is the grading system?",
+      "answer": "Internal grades: A-1 80-100, A 70 to below 80, B 60 to below 70, C 50 to below 60, D 40 to below 50, E 33 to below 40, F below 33.",
+      "category": "exams",
+      "alternatives": [
+        "grades kaise milte hain"
+      ],
+      "keywords": [
+        "grading",
+        "grade"
+      ],
+      "source_reference": "Section 9",
+      "source_page": 43
+    },
+    {
+      "course_code": null,
+      "external_key": "x-faculty",
+      "question": "Who are the teachers?",
+      "answer": "Director: Mr. Kamran Siddiqui; Academic Coordinator: Ms. Sadia Farooqui; Admission Officer: Mr. Bilal Ahmed. Teachers: Mathematics: Mr. Faisal Raza; Physics: Mr. Usman Qureshi; Chemistry: Ms. Hina Sheikh; Biology: Dr. Mariam Ali; Computer Science: Mr. Hamza Khan; English: Ms. Ayesha Noor. These are fictional demonstration profiles.",
+      "category": "faculty",
+      "alternatives": [
+        "faculty",
+        "teachers kaun hain",
+        "staff",
+        "who is the director",
+        "academic coordinator"
+      ],
+      "keywords": [
+        "teacher",
+        "faculty",
+        "director"
+      ],
+      "source_reference": "Section 6",
+      "source_page": 40
+    },
+    {
+      "course_code": null,
+      "external_key": "x-dress",
+      "question": "Is there a dress code?",
+      "answer": "Wear neat, modest clothing and carry the ID card.",
+      "category": "rules",
+      "alternatives": [
+        "uniform",
+        "uniform hai"
+      ],
+      "keywords": [
+        "dress",
+        "uniform"
+      ],
+      "source_reference": "Section 8",
+      "source_page": 42
+    }
+  ],
+  "knowledge": [
+    {
+      "external_key": "kb-about",
+      "title": "About SYNCX: history, mission and teaching",
+      "category": "about",
+      "content": "History and establishment\nSYNCX opened in 2018 in Gulshan-e-Iqbal as a small evening centre with two classrooms, teaching mathematics and\nscience to matric students. Intermediate classes were added in 2019. Recorded revision material and online doubt\nsessions began in 2020. Computer, language and entry test programmes followed, and the centre now serves learners\nfrom Grade 6 to Grade 12.\nMission\nTo give every student clear concepts, steady practice and honest feedback, so that they can progress with confidence.\nVision\nTo be a trusted learning centre in Karachi that prepares students for examinations, further study and useful real-world\nskills.\nEducational philosophy\nUnderstanding comes before memorising. Every student can improve with regular practice, a safe place to ask\nquestions and a plan that matches their level. Character, punctuality and respect matter as much as marks.\nTeaching methodology\nEach topic follows a cycle: explain, demonstrate, practise, test and review. Teachers check prior knowledge, teach in\nsmall steps, set written practice, run weekly tests and reteach weak areas. Class size is limited to 30 students.\nWhy choose SYNCX\nSmall batches, a fixed syllabus plan, weekly testing, written progress reports, doubt-clearing sessions, parent meetings\nand published fees with clear refund rules.",
+      "source_document": "SYNCX_Coaching_Centre_Handbook.pdf",
+      "source_page": 4
+    },
+    {
+      "external_key": "kb-achievements",
+      "title": "Academic achievements (illustrative)",
+      "category": "about",
+      "content": "In the demo 2025–26 session, 92% of enrolled board candidates who attended at least 75% of classes passed their\nexaminations. This is sample data, not an audited result, and it is not a promise of any future result. Students also take\npart in quizzes, science exhibitions, debate practice and career talks.\nLearning environment\nA respectful, supervised and focused campus with separate seating for female students, a library corner, study area\nand computer laboratory. No student is mocked for asking a question.",
+      "source_document": "SYNCX_Coaching_Centre_Handbook.pdf",
+      "source_page": 5
+    },
+    {
+      "external_key": "kb-faculty",
+      "title": "Faculty and administration",
+      "category": "faculty",
+      "content": "All profiles are fictional demonstration information. Associate teaching staff support the leads and teach Urdu, Sindhi,\nIslamiat, Social and Pakistan Studies, Commerce, Economics and Statistics.\nDirector: Mr. Kamran Siddiqui\nQualification MBA; MSc Mathematics\nExperience 17 years\nSubjects taught Leadership; no regular classes\nSpecialisation Institutional planning and quality\nAcademic Coordinator: Ms. Sadia Farooqui\nQualification M.Ed; MSc Zoology\nExperience 12 years\nSubjects taught Academic planning\nSpecialisation Timetables, assessment and counselling\nAdmission Officer: Mr. Bilal Ahmed\nQualification BBA\nExperience 6 years in admissions\nSubjects taught Not a teaching role\nSpecialisation Inquiries, admissions and fee records\nMathematics Teacher: Mr. Faisal Raza\nQualification MSc Mathematics; B.Ed\nExperience 11 years\nSubjects taught Mathematics, ECAT Mathematics\nSpecialisation Calculus and problem solving\nPhysics Teacher: Mr. Usman Qureshi\nQualification MSc Physics\nExperience 9 years\nSubjects taught Physics, crash course\nSpecialisation Numericals and concept demonstrations\nChemistry Teacher: Ms. Hina Sheikh\nQualification MSc Chemistry; B.Ed\nExperience 8 years\nSubjects taught Chemistry, crash course\nSpecialisation Organic and physical chemistry\nBiology Teacher: Dr. Mariam Ali\nQualification MBBS\nExperience 7 years\nSubjects taught Biology, MDCAT Biology\nSpecialisation Diagrams and MCQ strategy\nComputer Science Teacher: Mr. Hamza Khan\nQualification BS Computer Science\nExperience 6 years\nSubjects taught Computer Science, Python, Web\nSpecialisation Programming and project learning\nEnglish Teacher: Ms. Ayesha Noor\nQualification MA English; CELTA\nExperience 10 years\nSubjects taught English, Spoken English\nSpecialisation Writing and spoken fluency",
+      "source_document": "SYNCX_Coaching_Centre_Handbook.pdf",
+      "source_page": 40
+    },
+    {
+      "external_key": "kb-admission",
+      "title": "Admission procedure and required documents",
+      "category": "admission",
+      "content": "Step 1: Initial inquiry\nVisit reception, call, send a WhatsApp message or email. Staff share fees, timings and seat availability.\nStep 2: Course selection\nChoose the course code and batch with a counsellor. Up to 2 free trial class days are available, subject to seats.\nStep 3: Admission form\nSubmit the signed form. A parent or guardian signs for applicants under 18.\nStep 4: Required documents\nSubmit copies of the documents listed below.\nStep 5: Assessment test\nA free 30–45 minute placement test is taken for Grades 6–10, intermediate programmes and Mathematics Foundation. It\nguides support and does not replace eligibility. Scholarship claims are verified from result cards.\nStep 6: Fee submission\nPay the amount due at joining and keep the receipt.\nStep 7: Batch allocation\nSeats are allotted by eligibility and order of completed payment.\nStep 8: Student ID\nAn ID card is issued within 5 working days.\nStep 9: Orientation\nStudents and parents learn the rules, timetable and contacts.\nStep 10: Start of classes\nAttend from the announced date with ID card and materials.\nRequired documents\nApplicant Documents\nAll Admission form, 2 passport photographs, emergency contact\nUnder 18 Student B-Form or birth certificate copy; parent CNIC copy\n18 or older Own CNIC copy\nSchool programmes Last school result or progress report\nIntermediate and Commerce Matric result or admit card; First Year result for Second Year\nEntry tests Latest intermediate result or enrolment proof\nScholarship or assistance Result card; for need-based, household income evidence\nAdmission is confirmed only when eligibility is verified, documents are received, a seat is available and the joining fee is\npaid.",
+      "source_document": "SYNCX_Coaching_Centre_Handbook.pdf",
+      "source_page": 41
+    },
+    {
+      "external_key": "kb-rules",
+      "title": "Rules and regulations",
+      "category": "rules",
+      "content": "Attendance\nAttendance is compulsory. The minimum is 75% in each course, required for mock or final examinations and\ncertificates. A medical or emergency case may be reviewed by the Academic Coordinator. Parents are informed after 3\nconsecutive unexplained absences.\nPunctuality\nArrive 5 minutes early. Arrival more than 10 minutes late is marked late; three late marks count as one absence.\nDiscipline and dress\nWear neat, modest clothing and carry the ID card. Bullying, harassment, violence, smoking, vaping, weapons and\nprohibited substances are not allowed.\nMobile phones\nKeep phones silent and in the bag during class. No recording or photography without permission. A phone misused in\nclass may be held until the end of the day.\nClassroom behaviour\nListen respectfully, keep the room clean and protect equipment. Damage caused deliberately is charged at repair cost.\nHomework\nSubmit by the due date. Three missed assignments in a month lead to a parent notice.\nMonthly tests and final examinations\nAll are compulsory. A missed test is re-arranged free with an approved reason given within 3 days; otherwise a PKR 500\nre-test fee applies.\nLeave\nApply in writing or by WhatsApp from the parent’s number, one day in advance where possible. Approved leave still\ncounts as absence in the attendance percentage.\nParent-teacher meetings\nHeld every two months, and on request by appointment.\nAcademic misconduct\nCheating, copying or using unauthorised devices gives zero in that paper and a written warning.\nSuspension and termination\nNormal steps are verbal warning, written warning with parent meeting, suspension of up to 7 days, then termination.\nSerious safety violations can lead to immediate suspension. A student may appeal in writing to the Director within 7\ndays. Fees follow the refund policy.",
+      "source_document": "SYNCX_Coaching_Centre_Handbook.pdf",
+      "source_page": 42
+    },
+    {
+      "external_key": "kb-exams",
+      "title": "Examination and assessment system",
+      "category": "exams",
+      "content": "Assessment When Purpose\nWeekly test Each week in annual programmes Check recent topics\nMonthly assessment Last week of the month Cumulative progress\nMidterm School: September 2027; Inter: December 2027 First-half syllabus\nMock examination School: January–February 2028; Inter: Board-pattern practice\nMarch–April 2028\nFinal examination School: February 2028; Inter: May 2028 Internal session result\nPractical Science and computer groups, per schedule Laboratory skills and records\nCourse final Last week of short and crash courses Completion decision\nEntry test mocks Weekly, with full mocks in the last month Timing and accuracy\nWeighting for annual programmes\nWeekly tests 10%, monthly assessments 20%, midterm 25%, final 35%, homework and participation 10%. Internal\nresults do not form part of board marks.\nGrading system (internal)\nPercentage Grade Remark\n80–100 A-1 Outstanding\n70–below 80 A Excellent\n60–below 70 B Very good\n50–below 60 C Good\n40–below 50 D Fair\n33–below 40 E Pass, needs support\nBelow 33 F Not passed\nReports, feedback and results\nWeekly marks are shared in class, monthly results within 7 working days and midterm or final results within 14 working\ndays. Progress reports are given monthly and include marks, attendance and teacher remarks. Parents can reply in\nwriting or book a meeting. A recheck request must be made within 7 days of the result. Results are shared privately.",
+      "source_document": "SYNCX_Coaching_Centre_Handbook.pdf",
+      "source_page": 43
+    },
+    {
+      "external_key": "kb-entry-timetable",
+      "title": "MDCAT and ECAT weekly session plan",
+      "category": "schedule",
+      "content": "Batch Day Session 1 Break Session 2\nTST-E (MDCAT) Mon Biology 18:00–19:15 19:15–19:25 Chemistry 19:25–20:40\nTST-E (MDCAT) Wed Physics 18:00–19:15 19:15–19:25 Biology 19:25–20:40\nTST-E (MDCAT) Fri English & Reasoning 18:00–19:15 19:15–19:25 Sectional test 19:25–20:40\nTST-E (ECAT) Mon Maths 18:00–19:15 19:15–19:25 Physics 19:25–20:40\nTST-E (ECAT) Wed Chemistry/CS 18:00–19:15 19:15–19:25 Maths 19:25–20:40\nTST-E (ECAT) Fri English 18:00–19:15 19:15–19:25 Sectional test 19:25–20:40\nTST-W (MDCAT) Sat Biology 09:00–10:50 10:50–11:10 Chemistry 11:10–13:00\nTST-W (MDCAT) Sun Physics 09:00–10:50 10:50–11:10 English, Reasoning, test\n11:10–13:00\nTST-W (ECAT) Sat Maths 09:00–10:50 10:50–11:10 Physics 11:10–13:00\nTST-W (ECAT) Sun Chemistry/CS 09:00–10:50 10:50–11:10 English and test 11:10–13:00",
+      "source_document": "SYNCX_Coaching_Centre_Handbook.pdf",
+      "source_page": 39
+    },
+    {
+      "external_key": "kb-facilities",
+      "title": "Facilities",
+      "category": "facilities",
+      "content": "Facility Who can use it Details\nAir-conditioned classrooms Most batches; not guaranteed in Backup power covers lights and fans; AC may\nevery room stop during outages\nSmart boards and digital Intermediate and entry test rooms; Screens, projector and smart boards\nequipment others by schedule\nScience laboratories Science groups and crash courses Supervised physics, chemistry and biology work\nonly\nComputer laboratory CMP courses and Computer Science 20 computers; one per student in computer\ngroups; school Computer periods course sessions\nLibrary and study area All students Reference books and past papers; 09:00–20:00\nMon–Sat\nWaiting area All students and visitors Seating near reception\nDrinking water All Filtered water\nWashrooms All Separate male and female washrooms\nCCTV and security All Cameras in entrances and common areas; guard\nand visitor register\nOnline learning support All enrolled students Recorded revision material and 2 live doubt\nsessions a week",
+      "source_document": "SYNCX_Coaching_Centre_Handbook.pdf",
+      "source_page": 44
+    },
+    {
+      "external_key": "kb-support",
+      "title": "Student support services",
+      "category": "support",
+      "content": "Academic counselling\nFree one-to-one sessions by appointment to plan study time and address weak subjects.\nCareer guidance\nTalks and sessions on degree options, entry tests and study routes. Guidance does not guarantee university admission.\nSubject selection\nHelp for Grade 8 students choosing Science or General, and matric students choosing an intermediate group.\nDoubt-clearing sessions\nTuesday and Thursday, 30 minutes after each batch on campus, plus two online sessions a week.\nExtra classes\nArranged free for weak topics when the Coordinator approves.\nExam preparation\nRevision weeks, past-paper practice and mock exams for enrolled students.\nParent-teacher consultations\nEvery two months and by appointment.\nScholarship guidance\nThe Admission Officer explains SYNCX awards and documents. Applications are decided within 10 working days.",
+      "source_document": "SYNCX_Coaching_Centre_Handbook.pdf",
+      "source_page": 44
+    },
+    {
+      "external_key": "kb-payments",
+      "title": "Payment and refund policies",
+      "category": "payments",
+      "content": "Payment deadlines and methods\nMonthly tuition is due by the 10th of each month. A first month is payable at joining. PKR 300 late fee applies from the\n11th; it becomes PKR 600 in total after the 20th. A student with two unpaid months may be suspended until dues are\narranged. Fees are charged for every course month including vacations and exam preparation months inside the course\nduration; there is no extra bill for months outside it.\nMethod Procedure\nCash Pay at the accounts desk and collect a stamped receipt\nBank transfer Request official demo account details from the admission office; write student ID as reference\nOnline payment Banking app or mobile wallet to the officially confirmed account; send the receipt to\naccounts@syncxcoaching.example within 24 hours\nThis demo publishes no account numbers. Never pay to a personal number shared by an unverified person.\nFee adjustment\nA batch change carries no charge. On an approved course change, unused tuition is credited and any difference in fees\nis charged or refunded. Overpayments are credited to the next month.\nWithdrawal procedure\nSubmit a signed withdrawal form, return the ID card and library items, and clear dues. The date the written form is\nreceived is the withdrawal date.\nRefund eligibility (monthly tuition)\nSituation Refund\nSYNCX cancels the course or batch with no acceptable alternative All unused tuition plus admission and registration fees\nWithdrawal before the first class 100% of first month tuition\nWithdrawal within 7 calendar days of the first class 50% of first month tuition\nLater withdrawal No refund for the current month\nUnused future months paid in advance 100%; if the 5% discount was used, attended months\nare recalculated at the rate without it\nRefunds are processed within 14 working days of approval. Other fees follow Section 4.\nAbsence and missed classes\nThere is no fee reduction for absence or leave. Students may use notes, recordings where available and doubt sessions.\nClasses cancelled by SYNCX are rescheduled.",
+      "source_document": "SYNCX_Coaching_Centre_Handbook.pdf",
+      "source_page": 45
+    },
+    {
+      "external_key": "kb-calendar",
+      "title": "Holidays and annual calendar",
+      "category": "calendar",
+      "content": "All dates are demo plans and may change through official announcements. Islamic holidays depend on moon sighting.\nPeriod Dates\nSchool session 1 April 2027 – 29 February 2028\nSchool admissions 15 January – 31 March 2027\nIntermediate and Commerce session 2 August 2027 – 31 May 2028\nIntermediate and Commerce admissions 1 June – 31 July 2027\nShort and entry test admissions Open until the Saturday before each intake, if seats remain\nSummer vacation (school programmes) 1–30 June 2027\nWinter vacation (all) 25–31 December 2027\nSchool midterms 13–25 September 2027\nInter midterms 6–18 December 2027\nSchool revision week / finals 7–12 February / 14–26 February 2028\nSchool mocks 17 January – 5 February 2028\nInter mocks 20 March – 15 April 2028\nInter revision week / finals 1–6 May / 8–20 May 2028\nPublic holidays (academic year, tentative)\nOccasion Expected date\nEid-ul-Fitr 2027 (before the session) Around 10 March 2027\nLabour Day 1 May\nEid-ul-Adha Around 17 May 2027\nYoum-e-Takbeer 28 May\nAshura Around 15–16 June 2027\nIndependence Day 14 August\nEid Milad-un-Nabi Around 15 August 2027\nIqbal Day 9 November\nQuaid-e-Azam Day 25 December\nSindh holiday (Benazir Bhutto anniversary) 27 December\nKashmir Day 5 February\nEid-ul-Fitr Around 27 February 2028\nPakistan Day 23 March\nRamadan timings\nRamadan is expected from about 8 February to 9 March 2027 and 28 January to 26 February 2028. Temporary timings:\nSCH-M 09:00–11:00; SCH-A 14:00–16:00; INT-M 08:30–11:00; INT-A 13:30–16:00; SC-M 10:00–11:15; SC-E 21:00–22:15;\nSC-W 13:30–15:45; INT-E and TST-E 21:00–23:00; TST-W 10:00–13:00; CR-A 14:00–16:00; CR-W 10:00–13:00. Parents\nmust approve late-evening attendance for minors.",
+      "source_document": "SYNCX_Coaching_Centre_Handbook.pdf",
+      "source_page": 46
+    },
+    {
+      "external_key": "kb-discounts",
+      "title": "Discounts, scholarships and other charges",
+      "category": "discounts",
+      "content": "Charge Amount\nLate fee: paid from the 11th to the 20th PKR 300\nLate fee: paid after the 20th PKR 600 in total (not 300 + 600)\nDuplicate student ID card PKR 300\nPaper rechecking, per paper PKR 500 (returned if a marking error is found)\nRe-test without an approved reason, per test PKR 500\nDuplicate certificate PKR 500\nDiscounts, scholarships and assistance\nBenefit Value Conditions\nSibling discount 10% for the 2nd child; 15% for Annual programmes (SCH, INT, COM). Applies to the lower\nthe 3rd and later tuition fee(s).\nMerit scholarship A 50% of tuition 90% or above in the last annual or board result\nMerit scholarship B 25% of tuition 80% to 89.99%\nMerit scholarship C 10% of tuition 70% to 79.99%\nNeed-based assistance Up to 50% of tuition Annual programmes; application, documents and interview;\nlimited seats\nEarly admission discount 50% off admission fee Annual programmes. School: by 15 March 2027.\nIntermediate and Commerce: by 30 June 2027.\nFull payment discount 5% off tuition All tuition of a course of 3 months or more paid in advance\nCombining rules: only one of sibling, merit or need-based applies (the highest). Early admission and full payment\ndiscounts may be added to it. The 5% is calculated after the main discount. Discounts never reduce registration,\nmaterials, examination, laboratory, deposit or late fees. Merit awards are reviewed every term and need at least 75%\nattendance and 70% average. Short, crash and entry test courses qualify only for the full payment discount (if 3 months\nor longer).",
+      "source_document": "SYNCX_Coaching_Centre_Handbook.pdf",
+      "source_page": 34
+    }
+  ]
+}
